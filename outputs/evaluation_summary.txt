@@ -1,0 +1,23 @@
+Dataset size: 2592 labeled sentences across 127 paragraphs
+Train sentences: 2049
+Test sentences: 543
+Labels: {'Prayog Vidhi': 457, 'Viniyog Vidhi': 415, 'Adhikar Vidhi': 354, 'Anuvad': 276, 'Purakalp': 324, 'Stuti': 260, 'Utpatti Vidhi': 143, 'Ninda': 158, 'Parakruti': 205}
+
+Accuracy: 0.4401
+
+Classification Report:
+               precision    recall  f1-score   support
+
+Adhikar Vidhi       0.42      0.59      0.49        78
+       Anuvad       0.37      0.34      0.35        44
+        Ninda       0.39      0.71      0.51        28
+    Parakruti       0.43      0.23      0.30        43
+ Prayog Vidhi       0.50      0.49      0.50       113
+     Purakalp       0.38      0.41      0.39        63
+        Stuti       0.49      0.36      0.41        53
+Utpatti Vidhi       0.63      0.38      0.47        32
+Viniyog Vidhi       0.44      0.40      0.42        89
+
+     accuracy                           0.44       543
+    macro avg       0.45      0.43      0.43       543
+ weighted avg       0.45      0.44      0.43       543

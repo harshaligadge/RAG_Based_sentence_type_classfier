@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RAG Sentence Classifier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>RAG Sentence Type Identification</h1>
+        <p>Upload dataset ZIP and run sentence classification</p>
+    </div>
+
+    <div class="navbar">
+        <div>
+            <a href="{{ url_for('index') }}">Home</a>
+            <a href="{{ url_for('predict') }}">Predict Sentence</a>
+        </div>
+    </div>
+
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            <div class="result-box">
+                {% for message in messages %}
+                    <p style="color:red;"><b>{{ message }}</b></p>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Model</h3>
+            <p>RAG</p>
+        </div>
+        <div class="card">
+            <h3>Classifier</h3>
+            <p>SVM</p>
+        </div>
+        <div class="card">
+            <h3>Feature</h3>
+            <p>TF-IDF</p>
+        </div>
+        <div class="card">
+            <h3>Labels</h3>
+            <p>9</p>
+        </div>
+    </div>
+
+    <div class="form-box">
+        <h2>Upload Dataset ZIP</h2>
+        <p>Upload your Paragraphs for RAG ZIP file and train the model.</p>
+
+        <form action="{{ url_for('run_model') }}" method="POST" enctype="multipart/form-data">
+            <input type="file" name="zip_file" accept=".zip" required>
+            <button type="submit" class="btn btn-success">Upload and Run Model</button>
+        </form>
+    </div>
+
+    <div class="result-box">
+        <h3>How to Use</h3>
+        <p>
+            1. Upload dataset ZIP from Home page  
+            <br>
+            2. Run model and view results  
+            <br>
+            3. Go to <b>Predict Sentence</b> page for individual predictions
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>

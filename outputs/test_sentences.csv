@@ -1,0 +1,544 @@
+paragraph_id,sentence_id,sentence,label
+109,1,How Satellites Help the World,Utpatti Vidhi
+109,2,"They also make GPS navigation possible, which helps people find directions while traveling.",Viniyog Vidhi
+109,3,Weather forecasting is another important service provided by satellites.,Viniyog Vidhi
+109,4,Satellites are also useful during natural disasters.,Viniyog Vidhi
+109,5,"Scientists study images from satellites to predict storms, rainfall, and other weather changes.",Prayog Vidhi
+109,6,They help rescue teams locate affected areas and plan relief work.,Prayog Vidhi
+109,7,"Space agencies like ISRO and NASA regularly launch satellites for communication, research, and environmental observation.",Prayog Vidhi
+109,8,"When you use maps on your phone to locate a place, satellites are helping you.",Adhikar Vidhi
+109,9,These satellites also help scientists study climate change and monitor forests and oceans.,Adhikar Vidhi
+109,10,A satellite is a machine launched into space to collect information and send signals back to Earth.,Anuvad
+109,11,"Without satellites, modern communication and weather prediction would be very difficult.",Anuvad
+109,12,"They quietly orbit the Earth, helping people in many ways every day.",Anuvad
+109,13,"Although we cannot see them easily, satellites play an important role in our everyday lives.",Stuti
+109,14,Null,Ninda
+109,15,"High above the Earth, thousands of satellites move around our planet in space.",Purakalp
+109,16,"For example, satellites help us watch television programs and use mobile phones.",Purakalp
+109,17,Null,Parakruti
+113,1,Artificial Intelligence in Everyday Life,Utpatti Vidhi
+113,2,"These tasks include recognizing speech, solving problems, learning from data, and making decisions.",Viniyog Vidhi
+113,3,"AI also plays a role in transportation, healthcare, and education.",Viniyog Vidhi
+113,4,These systems can understand spoken commands and respond to questions.,Prayog Vidhi
+113,5,AI is also used in recommendation systems on websites and streaming platforms.,Prayog Vidhi
+113,6,Navigation apps use AI algorithms to analyse traffic conditions and suggest the fastest routes.,Prayog Vidhi
+113,7,"In hospitals, AI systems assist doctors in analysing medical images and identifying diseases.",Prayog Vidhi
+113,8,"In education, AI-powered tools help personalize learning experiences for students by adapting lessons according to their progress.",Prayog Vidhi
+113,9,"For this reason, researchers and policymakers are working to ensure that AI is developed in a safe and ethical manner.",Adhikar Vidhi
+113,10,"When used responsibly, it can help solve complex problems, increase efficiency, and support scientific research.",Adhikar Vidhi
+113,11,Understanding AI is becoming increasingly important for students who will grow up in a technology-driven world.,Adhikar Vidhi
+113,12,"Artificial Intelligence, often called AI, refers to computer systems that can perform tasks that normally require human intelligence.",Anuvad
+113,13,Artificial Intelligence has the potential to improve many aspects of human life.,Stuti
+113,14,Null,Ninda
+113,15,"AI technology is becoming increasingly common in everyday life, even though many people may not realize it.",Purakalp
+113,16,One example of AI is voice assistants used on smartphones and smart speakers.,Purakalp
+113,17,"For instance, when watching videos on YouTube, the platform suggests new videos based on previous viewing choices.",Purakalp
+113,18,"However, the rapid growth of AI also raises important questions.",Parakruti
+113,19,Some people worry about job changes as machines become capable of performing certain tasks.,Parakruti
+113,20,Others are concerned about privacy and the responsible use of data.,Parakruti
+115,1,The Global Effort to Explore Mars,Utpatti Vidhi
+115,2,It is one of the closest planets to Earth and shares some similarities with our planet.,Viniyog Vidhi
+115,3,Many countries are involved in studying Mars through space missions.,Viniyog Vidhi
+115,4,"These missions examine the planet’s soil, atmosphere, and climate.",Viniyog Vidhi
+115,5,Scientists are particularly interested in whether water once existed on Mars.,Viniyog Vidhi
+115,6,Another goal of Mars exploration is to understand whether humans could one day live on the planet.,Viniyog Vidhi
+115,7,Robotic spacecraft and rovers have been sent to the planet to explore its surface and collect data.,Prayog Vidhi
+115,8,"Researchers are studying how astronauts might survive in the harsh conditions of Mars, where temperatures are extremely low and the atmosphere is thin.",Prayog Vidhi
+115,9,"Technologies such as special habitats, protective suits, and advanced life-support systems are being developed for future missions.",Prayog Vidhi
+115,10,"Because of this, scientists believe Mars may hold important clues about the history of the solar system and the possibility of life beyond Earth.",Adhikar Vidhi
+115,11,The study of Mars not only expands scientific understanding but also inspires curiosity and imagination among people around the world.,Adhikar Vidhi
+115,12,"Mars, often called the “Red Planet,” has fascinated scientists and astronomers for many years.",Anuvad
+115,13,Discovering such evidence would be one of the most important scientific achievements in human history.,Anuvad
+115,14,Null,Stuti
+115,15,Null,Ninda
+115,16,One famous rover mission operated by NASA has been exploring Mars and sending valuable information back to Earth.,Purakalp
+115,17,India has also successfully launched the Mars Orbiter Mission through ISRO.,Purakalp
+115,18,"If water was present, it raises the possibility that simple forms of life might have existed there as well.",Purakalp
+115,19,Each new mission provides more knowledge about the planet and brings humanity closer to exploring deeper parts of the solar system.,Purakalp
+115,20,"Although human missions to Mars are still many years away, scientific research continues to advance rapidly.",Parakruti
+119,1,The Importance of International Space Cooperation,Utpatti Vidhi
+119,2,International cooperation allows scientists and engineers from different nations to work together toward common goals.,Viniyog Vidhi
+119,3,Space cooperation also encourages peaceful relationships among nations.,Viniyog Vidhi
+119,4,International cooperation is also important for monitoring Earth from space.,Viniyog Vidhi
+119,5,"For this reason, many countries collaborate and share resources in order to conduct space missions.",Prayog Vidhi
+119,6,Astronauts from different countries live and work together aboard the station for several months at a time.,Prayog Vidhi
+119,7,"Satellites operated by different countries collect valuable information about weather patterns, climate change, and natural disasters.",Prayog Vidhi
+119,8,Their research helps scientists understand how living organisms behave in microgravity conditions.,Adhikar Vidhi
+119,9,This data helps scientists better understand the planet and respond to global challenges.,Adhikar Vidhi
+119,10,Space exploration inspires people around the world to learn more about science and technology.,Adhikar Vidhi
+119,11,"When nations work together beyond Earth’s atmosphere, they demonstrate that cooperation can achieve remarkable results.",Adhikar Vidhi
+119,12,Space exploration is one of humanity’s most exciting scientific achievements.,Anuvad
+119,13,This space station orbits the Earth and serves as a laboratory where astronauts conduct scientific experiments.,Anuvad
+119,14,Null,Stuti
+119,15,Null,Ninda
+119,16,One famous example of such cooperation is the International Space Station.,Purakalp
+119,17,"By sharing knowledge and technology, countries can achieve scientific progress more efficiently.",Purakalp
+119,18,"Space agencies such as NASA, European Space Agency, and ISRO often collaborate on missions and research projects.",Purakalp
+119,19,"The future of space exploration will likely depend on continued collaboration between countries, scientists, and engineers worldwide.",Purakalp
+119,20,"However, exploring space is extremely complex and expensive.",Parakruti
+12,1,I am very fond of visiting exhibitions.,Utpatti Vidhi
+12,2,Exhibitions are of various types.,Viniyog Vidhi
+12,3,There were articles of various types on display.,Viniyog Vidhi
+12,4,"But mainly it was an exhibition of books, paintings, graphics and clay models.",Viniyog Vidhi
+12,5,There were books on almost all subjects.,Viniyog Vidhi
+12,6,"The clay models included pitchers, kettles, glasses, dishes, saucers as well as figures of men and women.",Viniyog Vidhi
+12,7,"This was, as a matter of fact, an exhibition organised on an international scale.",Viniyog Vidhi
+12,8,"As I entered the main gate, I saw a huge statue made of clay.",Prayog Vidhi
+12,9,"Then, I entered into one of the halls where books were displayed.",Prayog Vidhi
+12,10,"Books on science, technology and engineering were displayed in one of the corners.",Prayog Vidhi
+12,11,"The books on subjects like history, sociology, political science, economics and literature were displayed in the other corner.",Prayog Vidhi
+12,12,There were huge volumes on almost all the branches of science and humanity.,Prayog Vidhi
+12,13,Leading publishers from across the world displayed their best titles and offered huge discounts on the same.,Prayog Vidhi
+12,14,"Many countries like the USA, Russia, England, Germany, France, Japan, Nepal, Sri Lanka etc. participated in this exhibition.",Prayog Vidhi
+12,15,They displayed their best abilities in sciences and humanities. Some of their top artists and painters were also present during the exhibition.,Prayog Vidhi
+12,16,This exhibition increased my knowledge.,Adhikar Vidhi
+12,17,This exhibition continued for a fortnight.,Adhikar Vidhi
+12,18,It attracted lakhs of visitors.,Adhikar Vidhi
+12,19,This exhibition has left an everlasting impression on my mind.,Adhikar Vidhi
+12,20,Null,Anuvad
+12,21,"But the exhibition which I saw a few months ago at Pragati Maidan, was the most impressive that I have seen so far.",Stuti
+12,22,Almost all the halls of Pragati Maidan were full with the displayed articles.,Stuti
+12,23,This was a very grand statue. For me it was really a piece of art.,Stuti
+12,24,The works of Shakespeare attracted a large crowd.,Stuti
+12,25,"Some of his works like Macbeth, Hamlet and Othello were selling like hot cakes.",Stuti
+12,26,"The hall in which clay models were displayed , was also a major attraction.",Stuti
+12,27,These clay models looked very beautiful. The children were delighted to see these toys of clay.,Stuti
+12,28,Null,Ninda
+12,29,I was really impressed to see the various exhibits.,Purakalp
+12,30,Null,Parakruti
+124,1,Protecting Endangered Animals,Utpatti Vidhi
+124,2,Protecting these animals is important to maintain the balance of ecosystems.,Viniyog Vidhi
+124,3,"When forests are cut down or polluted, animals lose their natural homes.",Viniyog Vidhi
+124,4,People can also contribute to protecting wildlife.,Viniyog Vidhi
+124,5,"When these habitats are destroyed, animals struggle to survive.",Prayog Vidhi
+124,6,"Climate change also affects wildlife by altering temperature and weather patterns, making it difficult for animals to adapt.",Prayog Vidhi
+124,7,Conservation efforts are being carried out worldwide to protect endangered species.,Prayog Vidhi
+124,8,"Avoiding products made from animal parts, supporting conservation programs, and spreading awareness are simple but effective actions.",Prayog Vidhi
+124,9,Wildlife sanctuaries and national parks provide safe environments where animals can live and reproduce.,Adhikar Vidhi
+124,10,Education plays a key role in teaching future generations about the importance of biodiversity.,Adhikar Vidhi
+124,11,"By taking responsibility today, humans can help preserve wildlife for the future.",Adhikar Vidhi
+124,12,Many animals around the world are in danger of becoming extinct. These animals are known as endangered species.,Anuvad
+124,13,Protecting endangered animals ensures that nature remains balanced and diverse.,Anuvad
+124,14,Null,Stuti
+124,15,Null,Ninda
+124,16,"For example, tigers, elephants, and pandas depend on forests for food and shelter.",Purakalp
+124,17,Organizations like World Wildlife Fund work to protect animals and raise awareness about conservation.,Purakalp
+124,18,Every species has a role in the ecosystem.,Purakalp
+124,19,"Their numbers are decreasing due to various reasons such as habitat destruction, pollution, climate change, and illegal hunting.",Parakruti
+124,20,Losing even one species can affect many others.,Parakruti
+125,1,The Growth of Digital Payments,Utpatti Vidhi
+125,2,"Digital payments allow people to send and receive money using mobile phones, computers, or cards instead of cash.",Viniyog Vidhi
+125,3,One advantage of digital payments is safety.,Viniyog Vidhi
+125,4,"With digital payment apps, people can pay bills, shop online, and transfer money within seconds.",Prayog Vidhi
+125,5,Even small businesses and street vendors are now accepting digital payments.,Prayog Vidhi
+125,6,Banks and technology companies are working together to make these systems secure and reliable.,Prayog Vidhi
+125,7,"Transactions are recorded electronically, which helps in keeping track of spending.",Prayog Vidhi
+125,8,"Therefore, it is important to use trusted apps and keep personal information safe.",Adhikar Vidhi
+125,9,"As technology improves, more people will be able to use these systems, making financial transactions easier and more efficient worldwide.",Adhikar Vidhi
+125,10,Carrying less cash reduces the risk of theft.,Anuvad
+125,11,"In recent years, the way people handle money has changed greatly.",Stuti
+125,12,"This system is becoming popular all over the world because it is fast, easy, and convenient.",Stuti
+125,13,"Despite these challenges, digital payments are becoming an important part of modern life.",Stuti
+125,14,"However, digital payments also have challenges.",Ninda
+125,15,Governments also encourage digital payments to reduce corruption and improve transparency in financial systems.,Purakalp
+125,16,Not everyone has access to smartphones or the internet.,Parakruti
+125,17,There are also concerns about online fraud and data security.,Parakruti
+14,1,Ganesh Chaturthi is an annual festival and one of the most revered festivals in India.,Utpatti Vidhi
+14,2,The festival is celebrated with grandeur and devotion all over India.,Viniyog Vidhi
+14,3,"Moreover, devotees chant Vedic hymns and offer prayers to God.",Viniyog Vidhi
+14,4,"Moreover, devotees chant Vedic hymns and offer prayers to God.",Viniyog Vidhi
+14,5,"Popular sweets include the Modak, which was believed to the favourite sweet of Lord Ganesha.",Viniyog Vidhi
+14,6,Celebrations begin in the Bhadrapada month (also called Bhaado) of the Hindu Calendar.,Prayog Vidhi
+14,7,This month corresponds to August or September in the Gregorian calendar. It ends exactly 11 days after the start.,Prayog Vidhi
+14,8,The public celebrates this festival by the installation of clay idols of Ganesha.,Prayog Vidhi
+14,9,"Elaborate stages, called pandals, are also seen as a part of the celebration.",Prayog Vidhi
+14,10,Temples and pandals often distribute offerings (called prasadams) to the general public.,Prayog Vidhi
+14,11,"When the festival ends, the idols of Lord Ganesha are carried in a public procession, often accompanied by music and dancing.",Prayog Vidhi
+14,12,It is then submerged in a nearby body of water or sea.,Prayog Vidhi
+14,13,"From a cultural perspective, Lord Ganesha signifies new beginnings and destroys any hindrances and obstructions.",Adhikar Vidhi
+14,14,"However, the festival has been observed outside India as well, in communities where Indians live.",Adhikar Vidhi
+14,15,"Also known as Vinayaka Chaturthi, the festival marks the birth of the Hindu God Ganesha.",Anuvad
+14,16,Null,Stuti
+14,17,Null,Ninda
+14,18,"More specifically, the festival signifies the arrival of Lord Ganesha with his mother, Goddess Parvati to earth from Mount Kailash (Kailash Parvat).",Purakalp
+14,19,"It is believed that when the clay idol dissolves, Lord Ganesha returns to Mount Kailash.",Purakalp
+14,20,"The celebrations are especially grand in the states of Andhra Pradesh, Chhattisgarh, Goa, Gujarat, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Odisha, Telangana and West Bengal.",Purakalp
+14,21,Null,Parakruti
+15,1,"Self-confidence is a state of mind where someone pushes their boundaries and encourages belief from the very beginning, and this comes from a place of self-love.",Utpatti Vidhi
+15,2,Everyone who has self-confidence gets to enjoy various perks that come along with that state of mind.,Utpatti Vidhi
+15,3,Overconfident people tend not to acknowledge every form of criticism and work on it.,Utpatti Vidhi
+15,4,"If Confidence is the key to success, or we can say it the first step towards success. If a person possesses self-confidence, then he/she has inevitably won half the battle.",Viniyog Vidhi
+15,5,It’s because self-confident people understand the impact of believing in themselves and relying on their abilities.,Viniyog Vidhi
+15,6,Null,Prayog Vidhi
+15,7,It helps you face your failure and own up to it in a positive light.,Adhikar Vidhi
+15,8,It helps you rise multiple times to believe that you will excel and improve in your next attempt.,Adhikar Vidhi
+15,9,So having moderation helps one attain just the right amount of self-confidence and self-love that will assure them success and satisfaction and happiness that we’d all love to experience from life.,Adhikar Vidhi
+15,10,"The way to gain self-confidence is completely personal and an internal decision, so no speech or essay or conversation will leave a person lacking; it changes all at once.",Adhikar Vidhi
+15,11,"Just like self-love, self-confidence takes time to acquire.",Adhikar Vidhi
+15,12,"But once you start believing in yourself, no one can stop you from conquering all the heights in your life and career.",Adhikar Vidhi
+15,13,You ought to love yourself to gain that freedom from doubting your actions.,Anuvad
+15,14,"Though being confident in themselves is one of the best abilities to acquire,",Anuvad
+15,15,"We see people in school, workplaces and public sectors who have achieved success be more initiative, more forward and active, and more confident with their decisions, making them stand out from the crowd.",Stuti
+15,16,"But when it comes to a person who cannot trust themselves or believe in themselves, success is a hard gain for them.",Ninda
+15,17,but one must also be familiar with the fine line separating self-confidence with overconfidence.,Ninda
+15,18,"Excess of anything is bad, and self-confidence is no exception to that rule.",Ninda
+15,19,Null,Purakalp
+15,20,They become more vulnerable to criticism and failure.,Parakruti
+15,21,They also find it super hard to get back on their feet and carry on.,Parakruti
+15,22,One of them being is finding the magnitude of a difficult job lesser than it is.,Parakruti
+15,23,"If you somehow lack this ability, there are high chances of you overcoming with pessimism.",Parakruti
+15,24,Their narcissism leads them to spiral down in the tunnel of failure.,Parakruti
+18,1,A teacher is a potter that makes molds the individuals throughout their life.,Utpatti Vidhi
+18,2,My Aim in life is to become a teacher and inspires young minds.,Utpatti Vidhi
+18,3,"The students who do not study well look for short cuts like copying in examination, but not to much use.",Utpatti Vidhi
+18,4,A teacher holds the capability to change the desired needs of the world and improve it. They influence some aspects of a student’s life.,Viniyog Vidhi
+18,5,They can make or mar a student’s life through their teaching.,Viniyog Vidhi
+18,6,"Sometimes, copying is organized on a mass scale.",Viniyog Vidhi
+18,7,"Some students use every method to cheat the invigilator and if they are caught, they shed crocodile tears.",Prayog Vidhi
+18,8,They beg before the supervisors but some aggressive students threaten the authorities with dire consequences.,Prayog Vidhi
+18,9,Their shrewd brain can be admired in the new methods they devise.,Prayog Vidhi
+18,10,"As soon as the students receive the question paper, they note down the questions on a piece of paper and throw it out of the window.",Prayog Vidhi
+18,11,"Their friends who are outside, write down the answers and try to smuggle them back to the students.",Prayog Vidhi
+18,12,They bribe the peon and the sweeper who bring these slips for them.,Prayog Vidhi
+18,13,They also go to the bathroom and collect the material from there.,Prayog Vidhi
+18,14,"When they are caught, at first, they try to beg with an apology.",Prayog Vidhi
+18,15,"If this method fails, then they try to threaten the invigilator.",Prayog Vidhi
+18,16,Some states have passed very strict laws to punish such students.,Prayog Vidhi
+18,17,"I aim to become part of this honourable profession, and to one, to inspire the students.",Adhikar Vidhi
+18,18,I aim to attain both personal and professional restitution as my Aim as a teacher.,Adhikar Vidhi
+18,19,My goal as a teacher is to drive and influence every student to achieve a better place in life and leave them knowledgeable enough to survive through the challenging world.,Adhikar Vidhi
+18,20,I aim to involve every growing student and influence them to uplift the needful and contribute to society’s upliftment.,Adhikar Vidhi
+18,21,"Students should well understand and keep in mind that copying serves no purpose, as said, “There is no short cut to success” and “Hard work is the only key to success.”",Adhikar Vidhi
+18,22,"In short, having an aim helps the person grow and reach success. It is essential to set a goal and timely execute with a positive mind to achieve success.",Anuvad
+18,23,"I sometimes wonder why do I aspire to become a teacher, and the choice emanated from a series of life experiences.",Stuti
+18,24,This habit should stop otherwise it would bring about a total collapse of the education system.,Ninda
+18,25,Education is a booming sector that gives a person the power to change the world.,Purakalp
+18,26,"According to Willian Arthur Ward, the unexceptional teacher teaches his/her students, a good teacher explains thoroughly, a superior teacher performs demonstrations, while the most excellent teacher inspires young minds.",Purakalp
+18,27,Null,Parakruti
+28,1,Amir Khan has evolved as an actor.,Utpatti Vidhi
+28,2,"In Bollywood and in art films, he has achieved great heights.",Viniyog Vidhi
+28,3,"As a very selective actor, Amir Khan only works in one film per year due to his commitment to the character.",Viniyog Vidhi
+28,4,"Supporting Jan lok pal bill and Narmada Bachao Andolan, he has raised his voice.",Viniyog Vidhi
+28,5,"As a result of his movie, he gained recognition as a success actor who worked with Juhi Chawla and was directed by Mansoor Khan while produced by Nasir Husain.",Prayog Vidhi
+28,6,He achieved box office success with Dil Hai Ke Manta Nahin in 1991 and Dil Hai in 1990.,Prayog Vidhi
+28,7,"In 1992, he conquered the heart of audiences with Jo Jeeta Wohi Sikandar and was there to rule forever.",Prayog Vidhi
+28,8,"Among his best-known works are Andaz Apna Apna, Rangleela, Raja Hindustani, Lagaan, Sarfarosh, Dangal, Mangal Pandey and many others.",Prayog Vidhi
+28,9,Satyamev Jayate is a talk show in which Amir Khan discusses various social causes.,Prayog Vidhi
+28,10,"Amir Khan also made his debut on television on 6th May, 2012.",Prayog Vidhi
+28,11,"On television and in real life, Amir Khan is associated with several social causes.",Prayog Vidhi
+28,12,He is also the UNICEF regional goodwill ambassador and brand ambassador for Incredible India Tourism.,Prayog Vidhi
+28,13,"By playing different characters in different genres, he has given variety to his audience.",Adhikar Vidhi
+28,14,"Currently, he is Indian cinema’s most admired and respected figure.",Adhikar Vidhi
+28,15,"In his production of Colonial drama Lagaan, Amir Khan has drawn International attention to Indian Cinema.",Adhikar Vidhi
+28,16,It is through his movies that he continually attempts to raise awareness regarding social issues.,Adhikar Vidhi
+28,17,"Honestly, he is an inspiration to me. He inspires me greatly because of his vision for life.",Adhikar Vidhi
+28,18,"There are several causes he supports, such as disaster relief, environmental health, health, education, human rights, slavery, human trafficking, etc.",Anuvad
+28,19,"As an actor, Mr. Perfectionist takes his responsibility toward the society seriously in addition to his work on the screen.",Anuvad
+28,20,Bollywood superstar Amir Khan is the role model for every aspiring actor in the country.,Stuti
+28,21,He makes movies that are heartfelt and are cherished for a lifetime.,Stuti
+28,22,"Critics and appreciators have praised his work. It’s not easy to become a star, but Amir has continuously evolved and reinvented his persona.",Stuti
+28,23,"With a variety of skills to his disposal he has proved to be a successful actor, director, playback singer, and producer.",Stuti
+28,24,Lagaan has also been in the top ten UK films list of the Locarno Film Festival and won public’s choice award there.,Stuti
+28,25,This star has a great personality overall.,Stuti
+28,26,Null,Ninda
+28,27,"In the 1970s, Amir Khan’s father Tasir Hussain and his uncle Nasir Hussain were both producers-directors and Tasir was born into a family of film makers.",Purakalp
+28,28,"His debut in the Bollywood movie industry came with Yadon Ki Barat in 1973 as a child actor. Over the past 45 years since he made his first movie appearance,",Purakalp
+28,29,It has won a number of awards and has become a blockbuster hit.,Purakalp
+28,30,He won the National Film Award for best film on family welfare for his debut feature Taare Zameen Par as well as numerous other awards for the film.,Purakalp
+28,31,"Just like every other actor he has faced hits and flops, controversy and embarrassment as well.",Parakruti
+29,1,"In the summer break, I went on a 3-day trip to Shimla with my school.",Utpatti Vidhi
+29,2,"The road was steep, and we encountered hundreds of langoors on the way.",Viniyog Vidhi
+29,3,"After travelling by train and bus to Kalka, we took a taxi to Shimla, and then checked in to our hotel.",Prayog Vidhi
+29,4,We visited the mall road on the first day.,Prayog Vidhi
+29,5,On our way back to the hotel we decided to stop at a restaurant on the mall road instead of eating momos as we walked down the street.,Prayog Vidhi
+29,6,We visited the Jakhu temple the next day.,Prayog Vidhi
+29,7,Later in the evening we visited a church and walked through the mall road again.,Prayog Vidhi
+29,8,"While I had previously been to hillsides, this one had a very refreshing feeling to it.",Adhikar Vidhi
+29,9,Null,Anuvad
+29,10,The weather was perfect and the place was stunning.,Stuti
+29,11,The company of friends made it even more memorable.,Stuti
+29,12,It was such a treat to eat all of them that dinner was unaffordable.,Stuti
+29,13,"We enjoyed the temple’s serene setting and enjoyed sitting in peace for some time. It was a little scary, but exciting at the same time.",Stuti
+29,14,"On the way back, we decided to trek down the road, which was an awesome experience.",Stuti
+29,15,Null,Ninda
+29,16,"After I entered my 6th grade, my parents allowed me to go on school trips for the first time.",Purakalp
+29,17,Null,Parakruti
+30,1,A chair is an important piece of furniture for any school or office.,Utpatti Vidhi
+30,2,The design of a chair is very important.,Viniyog Vidhi
+30,3,The chair should be comfortable and provide good support for the user.,Viniyog Vidhi
+30,4,It is also important that the chair is stable and will not tip over easily.,Viniyog Vidhi
+30,5,"It should be strong, comfortable and perfect to withstand the requirements.",Viniyog Vidhi
+30,6,"In many schools, students are required to bring their own chairs to class.",Prayog Vidhi
+30,7,It is also important to consider the environment in which the chair will be used.,Prayog Vidhi
+30,8,"If the chair is to be used in a school, it should be able to withstand the wear and tear of daily use.",Prayog Vidhi
+30,9,"It is important to choose a chair that is best suited for the individual’s needs. Some people prefer a soft, comfortable chair, while others prefer a more sturdy, hard-backed chair.",Adhikar Vidhi
+30,10,"If the chair is to be used in an office, it should be comfortable and stylish.",Adhikar Vidhi
+30,11,"A chair provides a place for a person to sit, and is often used as a place to store books or other materials.",Anuvad
+30,12,"Therefore, a chair is important piece of furniture, required everywhere at schools, college, offices, at home etc.",Stuti
+30,13,Null,Ninda
+30,14,"There are many different types of chairs available on the market, from traditional wooden chairs to modern plastic chairs.",Purakalp
+30,15,Null,Parakruti
+32,1,Kalpana Chawla was India’s first woman astronaut.,Utpatti Vidhi
+32,2,"In fact, Kalpana was one among the 566 people who went to space (as of 2020).",Viniyog Vidhi
+32,3,"Ever since childhood, Kalpana had a fascination with aeroplanes and flight.",Viniyog Vidhi
+32,4,"Kalpana was also a very bright student, having graduated from the Tagore School.",Viniyog Vidhi
+32,5,She joined in 1995 and was selected for her first flight in 1996.,Viniyog Vidhi
+32,6,She performed many experiments during her stay.,Viniyog Vidhi
+32,7,"She even accompanied her father to local flying clubs, where her fascination with planes only grew.",Prayog Vidhi
+32,8,"Her excellent grades helped her secure a seat in Aeronautical Engineering from Punjab Engineering College. She graduated and eventually moved to the United States, where she pursued a Master of Science degree from the University of Texas at Arlington.",Prayog Vidhi
+32,9,"Furthermore, Kalpana went on to secure a second Master’s as well as a P.hD degree from the University of Colorado Boulder.",Prayog Vidhi
+32,10,"After securing US citizenship, she applied for the NASA Astronaut Corps, a unit of NASA that selects, trains, and provides astronauts for various missions in space.",Prayog Vidhi
+32,11,"Her first mission in space began on 19th November 1997, aboard the Space Shuttle Columbia.",Prayog Vidhi
+32,12,"She safely returned to earth and was eventually selected for the second mission, which was scheduled to launch in July 2002.",Prayog Vidhi
+32,13,"Kalpana’s remains, along with the six other members were cremated and scattered at Zion National Park, Utah.",Prayog Vidhi
+32,14,"During the ill-fated flight, Kalpana had exchanged emails with the band as she was a big fan. She even carried two of their CD albums to space.",Prayog Vidhi
+32,15,"Hence, the tragedy was more personal for the band. Kalpana Chawla died doing what she loved.",Prayog Vidhi
+32,16,This event was captured by people with cameras on the ground as well as other military and government installations.,Adhikar Vidhi
+32,17,Null,Anuvad
+32,18,She achieved a feat that many people only dream about.,Stuti
+32,19,Her flight mission saw her clocking 15 days in space.,Stuti
+32,20,"The famous English rock band, Deep Purple had released an instrumental song called “Contact Lost” as a tribute.",Stuti
+32,21,"Her dedication and interest in flight and space travel have resonated with countless other individuals, inspiring them to follow their dreams.",Stuti
+32,22,She is considered a national hero in India and has posthumously received many awards and medals for her work.,Stuti
+32,23,Null,Ninda
+32,24,"When put into perspective, out of 7.8 billion people on earth, a total of just 566 individuals have travelled to space.",Purakalp
+32,25,"Kalpana Chawla was born on 17 March 1962 in Karnal, Haryana.",Purakalp
+32,26,"When put into perspective, out of 7.8 billion people on earth, a total of just 566 individuals have travelled to space.",Purakalp
+32,27,"Kalpana Chawla was born on 17 March 1962 in Karnal, Haryana.",Purakalp
+32,28,"On 1 February 2003, Space Shuttle Columbia broke apart when it re-entered the earth’s atmosphere.",Purakalp
+32,29,"During that time, the media and many organisations paid tribute to the fallen astronauts through many songs, novels and even naming dedications.",Purakalp
+32,30,"Moreover, a mountain was named in honour of the fallen astronauts in Colorado, called the Columbia Point.",Purakalp
+32,31,"However, the second mission posed many technical problems and other unforeseen events right before the launch.",Parakruti
+32,32,"Hence, the mission was finally postponed to January 2003.",Parakruti
+32,33,"Unfortunately, this would be her last mission as the space shuttle she and six other astronauts were flying in disintegrated.",Parakruti
+36,1,"In a glimpse of his love for children, our land began to remember his birthday as Children’s Day.",Utpatti Vidhi
+36,2,The folios of the life of Pt. Nehru are turned on this day and the offering arranged by him for the betterment of the kids is told.,Viniyog Vidhi
+36,3,Children’s Day is celebrated in many ways.,Viniyog Vidhi
+36,4,The main purpose of this celebration was to make all the citizens of India aware of giving rights to children to get the education.,Prayog Vidhi
+36,5,"Especially in schools, events are arranged to rejoice children’s day and several kinds of competitions are conducted.",Prayog Vidhi
+36,6,"At this festival, children are made knowledgeable of their rights and responsibilities.",Prayog Vidhi
+36,7,Picnics and various sports activities are arranged to host small children.,Prayog Vidhi
+36,8,Many kinds of programs are also conducted on radios and television which guide the children.,Prayog Vidhi
+36,9,Many non-government voluntary organizations are also working for the development of Children.,Prayog Vidhi
+36,10,"If we need to preserve our future, then it is the duty of all of us to build the future of these children in a better direction.",Adhikar Vidhi
+36,11,"It is their right to grow in the right direction and hence a well-organized and wealthy nation can be developed, depending on the future of the children.",Adhikar Vidhi
+36,12,hence we should recognize our children as the wealth of the country and protect them and develop their future.,Adhikar Vidhi
+36,13,"Children’s Day is dedicated to the care of children, but there is still a lot of consideration needed in India.",Adhikar Vidhi
+36,14,It is just not the government’s responsibility but the moral duty of all of us to save the fate of the children.,Adhikar Vidhi
+36,15,"If we need to make our country great, then we must pay attention to these innocent souls. Only then our nation will become prominent.",Adhikar Vidhi
+36,16,On this special day Pt. Jawaharlal Nehru is given tribute.,Anuvad
+36,17,Children’s day is commemorated with great joy in our nation.,Stuti
+36,18,Children’s Day has party organizations in our life.,Stuti
+36,19,Null,Ninda
+36,20,Nehru Ji had a glorious love for children and considered that children are the upcoming future creators of the nation.,Purakalp
+36,21,"Since Jawaharlal Nehru used to say that the property of any nation is not in its repository but in their schools,",Purakalp
+36,22,"In India, it is rejoiced by arranging some cultural events and celebrations.",Purakalp
+36,23,"Children have been freed from child labour based on the Force labour Act law, but still, we have failed to give an identification to their development.",Purakalp
+36,24,The youths of today are the eternity of India.,Purakalp
+36,25,But we do not even comprehend its primary purpose.,Parakruti
+4,1,"Training in a specific branch of applied science, such as engineering, agriculture, weaving, spinning, etc., is considered technical education.",Utpatti Vidhi
+4,2,It contrasts with liberal education which aims to impart general knowledge of arts and sciences.,Viniyog Vidhi
+4,3,Null,Prayog Vidhi
+4,4,"In the modern era, technical education is extremely important.",Adhikar Vidhi
+4,5,Null,Anuvad
+4,6,"The more advanced the country is in industry, the more prosperous the country is.",Purakalp
+4,7,"Technical knowledge is now the backbone of industrial progress, which holds the key to national prosperity.",Purakalp
+4,8,"Today, a country’s prosperity is determined by its industrial development.",Stuti
+4,9,Null,Ninda
+4,10,Null,Parakruti
+5,1,Television is a wonderful scientific gift.,Utpatti Vidhi
+5,2,It combines the advantages of cinema and radio.,Viniyog Vidhi
+5,3,It broadcasts live telecasts of major events.,Viniyog Vidhi
+5,4,It facilitates mass education.,Viniyog Vidhi
+5,5,It is very important in the world of sports and games.,Viniyog Vidhi
+5,6,Null,Prayog Vidhi
+5,7,There is a danger of becoming addicted to television.,Adhikar Vidhi
+5,8,"As a result, academic performance suffers.",Adhikar Vidhi
+5,9,It also has an impact on vision.,Adhikar Vidhi
+5,10,"As a result, programmes must be carefully chosen.",Adhikar Vidhi
+5,11,Null,Anuvad
+5,12,The most important and effective form of entertainment is television.,Stuti
+5,13,It is also the most effective advertising medium.,Stuti
+5,14,"However, it has some drawbacks. It is used to enhance the image of specific individuals. Some programmes are inappropriate for pupils to watch.",Ninda
+5,15,Null,Purakalp
+5,16,Null,Parakruti
+55,1,"A garden is one of the main attractions of a house, adding beauty and creating a soothing atmosphere around the home.",Utpatti Vidhi
+55,2,"Home-grown produce is free from pesticides, insecticides, and artificial colors, making it safe and healthy for children and the elderly.",Viniyog Vidhi
+55,3,"A garden also provides space for outdoor games, encouraging children to be active and physically fit throughout the day.",Viniyog Vidhi
+55,4,A garden offers relief from the routine of life and brings mental relaxation.,Viniyog Vidhi
+55,5,A garden creates a calm environment that relaxes both the mind and body.,Viniyog Vidhi
+55,6,A garden provides an opportunity to practice rainwater harvesting by setting up storage tanks to collect rainwater.,Viniyog Vidhi
+55,7,Maintaining a garden properly requires the knowledge and effort of a gardener.,Prayog Vidhi
+55,8,Regular trimming of grass and watering of plants are necessary to keep the greenery fresh and to prevent pests and diseases.,Prayog Vidhi
+55,9,Constructing a small shelter for pets in the garden is a good idea for those who own a dog or cat.,Prayog Vidhi
+55,10,Using sprinklers can help reduce unnecessary water wastage.,Prayog Vidhi
+55,11,Children can enjoy themselves by setting up small tents and playing there.,Adhikar Vidhi
+55,12,People may also practice meditation in such a peaceful setting.,Adhikar Vidhi
+55,13,"It brings individuals closer to nature, where they can listen to birds chirping and watch squirrels moving about.",Adhikar Vidhi
+55,14,It keeps pets cheerful and energetic.,Adhikar Vidhi
+55,15,The open space allows them to move around freely and enjoy the fresh air.,Adhikar Vidhi
+55,16,Null,Anuvad
+55,17,"It is not only pleasing to the eyes but also beneficial, as it gives us the chance to grow fresh fruits and vegetables.",Stuti
+55,18,Exercising in the midst of nature feels refreshing and helps restore balance and energy.,Stuti
+55,19,"Those who love a wide variety of flowers can plant different flowering plants in their garden, enhancing the beauty of the house.",Stuti
+55,20,Null,Ninda
+55,21,We should make efforts to save water in every possible way.,Purakalp
+55,22,Continuous stress and daily worries can frustrate a person after some time.,Parakruti
+65,1,"Education is a systematic process through which we gain knowledge, achieve progress, and bring prosperity and success into our lives.",Utpatti Vidhi
+65,2,"Education and knowledge are closely connected, yet they are not exactly the same.",Utpatti Vidhi
+65,3,"Education leads to enlightenment, spreads happiness, and forms the foundation of a civilized society.",Viniyog Vidhi
+65,4,"Through education, knowledge has been transmitted from one generation to the next.",Prayog Vidhi
+65,5,Education transforms us from within.,Adhikar Vidhi
+65,6,"It refines our character, strengthens our moral values, broadens our perspective, and prepares a nation for a brighter future.",Adhikar Vidhi
+65,7,It is one of the essential elements that distinguishes human beings from other living creatures.,Anuvad
+65,8,Education is the organized system created by humans to pass on knowledge.,Anuvad
+65,9,"In essence, education is the means through which knowledge is acquired and shared.",Anuvad
+65,10,"It is a powerful force that shapes who we are today. Therefore, it is rightly said that the level of education determines the success of many nations around the world.",Stuti
+65,11,Null,Ninda
+65,12,Null,Purakalp
+65,13,"Without education, the true purpose of human life cannot be fully realized.",Parakruti
+70,1,Importance of Discipline,Utpatti Vidhi
+70,2,"Discipline helps in developing good habits such as punctuality, honesty, and hard work.",Viniyog Vidhi
+70,3,Discipline also helps in managing emotions and avoiding impulsive decisions.,Viniyog Vidhi
+70,4,It teaches patience and perseverance.,Viniyog Vidhi
+70,5,It motivates individuals to stay committed to their responsibilities.,Viniyog Vidhi
+70,6,True discipline is about understanding the importance of rules and willingly following them.,Viniyog Vidhi
+70,7,It builds character and strengthens moral values.,Viniyog Vidhi
+70,8,Discipline starts at home and continues in school and society.,Prayog Vidhi
+70,9,"In sports, discipline is essential for practice and performance.",Prayog Vidhi
+70,10,"In the military, discipline ensures unity and effectiveness.",Prayog Vidhi
+70,11,Parents and teachers play an important role in teaching discipline to children.,Prayog Vidhi
+70,12,"A disciplined person respects time, elders, and laws.",Adhikar Vidhi
+70,13,A disciplined person can overcome difficulties more easily because they remain focused on their goals.,Adhikar Vidhi
+70,14,"In professional life, disciplined employees are more reliable and productive.",Adhikar Vidhi
+70,15,They manage time efficiently and meet deadlines.,Adhikar Vidhi
+70,16,Self-discipline is especially important because it comes from within.,Anuvad
+70,17,"It means following rules, maintaining self-control, and behaving responsibly.",Anuvad
+70,18,Athletes must follow strict routines to achieve success.,Anuvad
+70,19,Discipline is the key to success in life.,Stuti
+70,20,"Therefore, discipline is essential for personal growth and societal harmony.",Stuti
+70,21,It creates a structured and successful life.,Stuti
+70,22,Null,Ninda
+70,23,"However, discipline should not be confused with punishment.",Purakalp
+70,24,"Without discipline, life becomes disorganized and chaotic.",Parakruti
+72,1,Importance of Physical Exercise,Utpatti Vidhi
+72,2,Physical exercise is essential for maintaining good health.,Viniyog Vidhi
+72,3,"Regular exercise strengthens muscles, improves blood circulation, and boosts immunity.",Viniyog Vidhi
+72,4,"It helps prevent diseases such as obesity, diabetes, and heart problems.",Viniyog Vidhi
+72,5,Exercise also improves mental health by reducing stress and anxiety.,Viniyog Vidhi
+72,6,Exercise improves concentration and memory power.,Viniyog Vidhi
+72,7,It also promotes teamwork and sportsmanship.,Viniyog Vidhi
+72,8,Physical fitness increases self-confidence and positivity.,Viniyog Vidhi
+72,9,It also improves sleep quality.,Viniyog Vidhi
+72,10,"Activities like walking, jogging, swimming, yoga, and playing sports are beneficial.",Prayog Vidhi
+72,11,A balanced routine of study and exercise leads to overall development.,Prayog Vidhi
+72,12,Even simple habits like taking stairs instead of elevators can improve fitness.,Prayog Vidhi
+72,13,Students who engage in physical activities remain energetic and focused in their studies.,Adhikar Vidhi
+72,14,"Therefore, regular exercise should be a part of everyone’s daily routine.",Anuvad
+72,15,A healthy body supports a healthy mind.,Stuti
+72,16,Null,Ninda
+72,17,"In today’s world, many people lead a sedentary lifestyle due to technology and busy schedules.",Purakalp
+72,18,Schools should encourage sports and physical education programs,Purakalp
+72,19,Null,Parakruti
+76,1,Science in Everyday Life,Utpatti Vidhi
+76,2,Science has made life more comfortable and convenient.,Viniyog Vidhi
+76,3,Science also plays a crucial role in healthcare.,Viniyog Vidhi
+76,4,"In agriculture, scientific methods improve crop production and ensure food security.",Viniyog Vidhi
+76,5,Science encourages curiosity and critical thinking.,Viniyog Vidhi
+76,6,"From the moment we wake up in the morning, we use science in different ways.",Prayog Vidhi
+76,7,"Even simple activities like boiling water, riding a bicycle, or switching on a fan involve scientific principles.",Prayog Vidhi
+76,8,"Household appliances such as refrigerators, washing machines, and microwave ovens save time and effort.",Prayog Vidhi
+76,9,"Vaccines, medicines, and medical equipment help in preventing and treating diseases.",Prayog Vidhi
+76,10,"Mobile phones and the internet have revolutionized communication, allowing people to connect instantly across the world.",Adhikar Vidhi
+76,11,"Farmers use improved seeds, fertilizers, and irrigation techniques developed through scientific research.",Adhikar Vidhi
+76,12,It teaches us to ask questions and search for logical answers.,Adhikar Vidhi
+76,13,Students should understand that science is not just a subject to study for exams but a way of understanding the world around us.,Adhikar Vidhi
+76,14,"Therefore, it is important to balance scientific progress with ethical values.",Anuvad
+76,15,"In conclusion, science is deeply connected to our daily life and continues to improve the quality of human living.",Anuvad
+76,16,Null,Stuti
+76,17,"However, while science has many benefits, it should be used responsibly.",Ninda
+76,18,Science is not limited to laboratories or classrooms; it is present in almost every aspect of our daily life.,Purakalp
+76,19,"The alarm clock that wakes us up, the toothpaste we use to brush our teeth, the gas stove used for cooking, and the electricity that powers our homes are all results of scientific inventions.",Purakalp
+76,20,"In transportation, cars, buses, trains, and airplanes are all products of scientific advancement.",Purakalp
+76,21,"During difficult times, such as pandemics, scientific research helps develop solutions quickly.",Purakalp
+76,22,Misuse of technology can lead to environmental problems and health issues.,Parakruti
+78,1,The Importance of Self-Confidence,Utpatti Vidhi
+78,2,A self-confident person trusts themselves and does not easily give up in difficult situations.,Viniyog Vidhi
+78,3,It means having a positive attitude toward oneself while remaining humble and respectful.,Viniyog Vidhi
+78,4,Confidence grows when we prepare well and practice regularly.,Viniyog Vidhi
+78,5,Self-confidence also helps in decision-making.,Viniyog Vidhi
+78,6,It strengthens mental health by reducing anxiety and self-doubt.,Viniyog Vidhi
+78,7,"Similarly, practicing for speeches or competitions reduces fear and nervousness.",Prayog Vidhi
+78,8,"When individuals trust themselves, they are less influenced by negative peer pressure.",Prayog Vidhi
+78,9,Parents and teachers play an important role in building confidence by encouraging children and appreciating their efforts.,Prayog Vidhi
+78,10,Setting small goals and achieving them step by step also increases confidence.,Prayog Vidhi
+78,11,"Positive thinking, regular practice, and self-discipline are key factors in developing self-confidence.",Prayog Vidhi
+78,12,"For students, self-confidence plays a major role in academic and personal success.",Adhikar Vidhi
+78,13,"When students believe in themselves, they participate actively in class, ask questions without fear, and express their ideas clearly.",Adhikar Vidhi
+78,14,"It is the belief in one’s own abilities, skills, and judgment.",Anuvad
+78,15,"Therefore, self-confidence is the foundation of success and personal growth.",Anuvad
+78,16,Self-confidence is one of the most important qualities a person can develop.,Stuti
+78,17,Null,Ninda
+78,18,"For example, a student who studies sincerely for exams will feel more confident while writing the paper.",Purakalp
+78,19,Every successful person in history faced difficulties but remained confident in their abilities.,Purakalp
+78,20,"In life, challenges are unavoidable, but confidence gives us the courage to face them bravely.",Purakalp
+78,21,"Lack of confidence, on the other hand, may prevent a student from performing well even if they are talented.",Parakruti
+78,22,Self-confidence does not mean arrogance or thinking that one is better than others.,Parakruti
+78,23,"Failures should not destroy confidence; instead, they should be treated as opportunities to learn and improve.",Parakruti
+82,1,The Role of Youth in Nation Building,Utpatti Vidhi
+82,2,"They represent energy, creativity, and innovation.",Viniyog Vidhi
+82,3,Young people have fresh ideas and enthusiasm to bring change in society.,Viniyog Vidhi
+82,4,"Youth participation in social activities, community service, and awareness campaigns helps in solving societal problems.",Viniyog Vidhi
+82,5,Youth also play an important role in maintaining unity and harmony in a diverse country.,Viniyog Vidhi
+82,6,"If guided properly, they can contribute significantly to the development of the nation.",Prayog Vidhi
+82,7,"They can promote environmental protection, literacy programs, and health awareness in their communities.",Prayog Vidhi
+82,8,"By respecting different cultures and religions, they strengthen national integration.",Prayog Vidhi
+82,9,"In the political sphere, youth can raise their voices against injustice and corruption.",Prayog Vidhi
+82,10,"Proper guidance from parents, teachers, and leaders is essential.",Prayog Vidhi
+82,11,"Sports, arts, and entrepreneurship also offer productive channels for youth energy.",Prayog Vidhi
+82,12,"When young individuals are educated and skilled, they can contribute to economic growth and technological advancement.",Adhikar Vidhi
+82,13,Their active participation in democratic processes strengthens governance.,Adhikar Vidhi
+82,14,"When youth are motivated and responsible, they become agents of progress and reform.",Adhikar Vidhi
+82,15,Education plays a crucial role in shaping responsible youth.,Anuvad
+82,16,"Therefore, youth are not just the future of the nation; they are its present strength.",Anuvad
+82,17,"Their dedication, innovation, and hard work can lead a country toward prosperity and peace.",Anuvad
+82,18,"However, youth energy must be directed positively.",Stuti
+82,19,Null,Ninda
+82,20,Youth are the backbone of any nation.,Parakruti
+82,21,The future of a country depends largely on its young generation.,Parakruti
+82,22,Skill development programs and employment opportunities should be provided to empower young people.,Parakruti
+82,23,History shows that many revolutions and reforms were led by young individuals who dreamed of a better society.,Parakruti
+82,24,"Parakalp – If they fall into bad habits such as substance abuse or violence, it can harm both themselves and society.",Parakruti
+87,1,Quantum Technology: The Next Technological Revolution,Utpatti Vidhi
+87,2,This allows them to solve extremely complex problems much faster than ordinary computers.,Viniyog Vidhi
+87,3,"Unlike traditional computers that use bits (0s and 1s), quantum computers use quantum bits or qubits, which can exist in multiple states at the same time.",Prayog Vidhi
+87,4,Companies like IBM and Google are investing heavily in quantum research.,Prayog Vidhi
+87,5,"Governments are also funding projects because quantum computing could revolutionize fields such as medicine, climate modelling, and cybersecurity.",Prayog Vidhi
+87,6,Students today may witness a technological shift that changes industries and global power structures.,Adhikar Vidhi
+87,7,The challenge lies in preparing society for both the benefits and the risks of this emerging technology.,Adhikar Vidhi
+87,8,Null,Anuvad
+87,9,"Although quantum computing is still in its early stages, its potential impact is enormous.",Stuti
+87,10,"However, quantum technology also presents risks.",Ninda
+87,11,"Today, scientists are working on what may become the next breakthrough—quantum technology.",Purakalp
+87,12,"In the past, the industrial revolution changed manufacturing, and the digital revolution transformed communication.",Purakalp
+87,13,"For example, quantum systems may help discover new medicines or predict weather patterns more accurately.",Purakalp
+87,14,"It could break current encryption systems, making sensitive information vulnerable.",Parakruti
+87,15,This creates a race between developing quantum computers and designing quantum-safe security systems.,Parakruti
+95,1,Genetic Engineering: Promise and Ethical Questions,Utpatti Vidhi
+95,2,Should humans have the power to alter life at such a fundamental level?,Utpatti Vidhi
+95,3,"Genetic engineering allows scientists to change the DNA of plants, animals, and even humans to improve certain traits.",Viniyog Vidhi
+95,4,"While genetic engineering can cure diseases,",Viniyog Vidhi
+95,5,Organizations such as the World Health Organization monitor global discussions on gene editing to ensure safety and ethical standards.,Prayog Vidhi
+95,6,Scientists must follow strict guidelines before conducting experiments.,Prayog Vidhi
+95,7,This technology offers hope to millions suffering from genetic disorders.,Adhikar Vidhi
+95,8,"Genetic engineering has the potential to transform medicine and agriculture, yet it must be handled with responsibility and caution.",Adhikar Vidhi
+95,9,Modern science has reached a stage where humans can modify genes—the basic units of heredity in living organisms.,Anuvad
+95,10,The issue is not only scientific but moral and social.,Anuvad
+95,11,"However, along with hope comes serious ethical questions.",Anuvad
+95,12,"In the end, progress should serve humanity, not create new divisions or risks.",Anuvad
+95,13,Null,Stuti
+95,14,"There are also concerns about inequality, as expensive treatments may only be available to wealthy people.",Ninda
+95,15,"For instance, crops can be made resistant to pests, and certain diseases may be treated by correcting faulty genes.",Purakalp
+95,16,"The famous CRISPR technology has made gene editing faster and more precise, but it has also increased debate worldwide.",Purakalp
+95,17,Different cultures and religions have different views on altering human genes.,Purakalp
+95,18,it could also be misused to create “designer babies” with selected physical features or abilities.,Parakruti

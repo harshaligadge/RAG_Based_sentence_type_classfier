@@ -1,0 +1,1706 @@
+Paragraph 4
+--------------------------------------------------------------------------------
+Sentence: Training in a specific branch of applied science, such as engineering, agriculture, weaving, spinning, etc., is considered technical education.
+Sentence Type: Utpatti Vidhi | Confidence: 0.7235
+
+Sentence: It contrasts with liberal education which aims to impart general knowledge of arts and sciences.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7703
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: In the modern era, technical education is extremely important.
+Sentence Type: Purakalp | Confidence: 0.5613
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: The more advanced the country is in industry, the more prosperous the country is.
+Sentence Type: Stuti | Confidence: 0.672
+
+Sentence: Technical knowledge is now the backbone of industrial progress, which holds the key to national prosperity.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7657
+
+Sentence: Today, a country’s prosperity is determined by its industrial development.
+Sentence Type: Purakalp | Confidence: 0.6588
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+
+Paragraph 5
+--------------------------------------------------------------------------------
+Sentence: Television is a wonderful scientific gift.
+Sentence Type: Stuti | Confidence: 0.7299
+
+Sentence: It combines the advantages of cinema and radio.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7463
+
+Sentence: It broadcasts live telecasts of major events.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8321
+
+Sentence: It facilitates mass education.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7735
+
+Sentence: It is very important in the world of sports and games.
+Sentence Type: Stuti | Confidence: 0.6486
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: There is a danger of becoming addicted to television.
+Sentence Type: Adhikar Vidhi | Confidence: 0.8031
+
+Sentence: As a result, academic performance suffers.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7913
+
+Sentence: It also has an impact on vision.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5045
+
+Sentence: As a result, programmes must be carefully chosen.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5945
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: The most important and effective form of entertainment is television.
+Sentence Type: Stuti | Confidence: 0.691
+
+Sentence: It is also the most effective advertising medium.
+Sentence Type: Stuti | Confidence: 0.8045
+
+Sentence: However, it has some drawbacks. It is used to enhance the image of specific individuals. Some programmes are inappropriate for pupils to watch.
+Sentence Type: Ninda | Confidence: 0.9504
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+
+Paragraph 12
+--------------------------------------------------------------------------------
+Sentence: I am very fond of visiting exhibitions.
+Sentence Type: Stuti | Confidence: 0.6197
+
+Sentence: Exhibitions are of various types.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7809
+
+Sentence: There were articles of various types on display.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8208
+
+Sentence: But mainly it was an exhibition of books, paintings, graphics and clay models.
+Sentence Type: Adhikar Vidhi | Confidence: 0.555
+
+Sentence: There were books on almost all subjects.
+Sentence Type: Purakalp | Confidence: 0.6331
+
+Sentence: The clay models included pitchers, kettles, glasses, dishes, saucers as well as figures of men and women.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6051
+
+Sentence: This was, as a matter of fact, an exhibition organised on an international scale.
+Sentence Type: Purakalp | Confidence: 0.714
+
+Sentence: As I entered the main gate, I saw a huge statue made of clay.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8488
+
+Sentence: Then, I entered into one of the halls where books were displayed.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6267
+
+Sentence: Books on science, technology and engineering were displayed in one of the corners.
+Sentence Type: Purakalp | Confidence: 0.4613
+
+Sentence: The books on subjects like history, sociology, political science, economics and literature were displayed in the other corner.
+Sentence Type: Purakalp | Confidence: 0.6396
+
+Sentence: There were huge volumes on almost all the branches of science and humanity.
+Sentence Type: Purakalp | Confidence: 0.5533
+
+Sentence: Leading publishers from across the world displayed their best titles and offered huge discounts on the same.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6498
+
+Sentence: Many countries like the USA, Russia, England, Germany, France, Japan, Nepal, Sri Lanka etc. participated in this exhibition.
+Sentence Type: Purakalp | Confidence: 0.7157
+
+Sentence: They displayed their best abilities in sciences and humanities. Some of their top artists and painters were also present during the exhibition.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6372
+
+Sentence: This exhibition increased my knowledge.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5984
+
+Sentence: This exhibition continued for a fortnight.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7558
+
+Sentence: It attracted lakhs of visitors.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6966
+
+Sentence: This exhibition has left an everlasting impression on my mind.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5455
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: But the exhibition which I saw a few months ago at Pragati Maidan, was the most impressive that I have seen so far.
+Sentence Type: Stuti | Confidence: 0.5969
+
+Sentence: Almost all the halls of Pragati Maidan were full with the displayed articles.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5544
+
+Sentence: This was a very grand statue. For me it was really a piece of art.
+Sentence Type: Purakalp | Confidence: 0.5677
+
+Sentence: The works of Shakespeare attracted a large crowd.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5743
+
+Sentence: Some of his works like Macbeth, Hamlet and Othello were selling like hot cakes.
+Sentence Type: Purakalp | Confidence: 0.7243
+
+Sentence: The hall in which clay models were displayed , was also a major attraction.
+Sentence Type: Viniyog Vidhi | Confidence: 0.694
+
+Sentence: These clay models looked very beautiful. The children were delighted to see these toys of clay.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5773
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: I was really impressed to see the various exhibits.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7412
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+
+Paragraph 14
+--------------------------------------------------------------------------------
+Sentence: Ganesh Chaturthi is an annual festival and one of the most revered festivals in India.
+Sentence Type: Utpatti Vidhi | Confidence: 0.7724
+
+Sentence: The festival is celebrated with grandeur and devotion all over India.
+Sentence Type: Purakalp | Confidence: 0.6561
+
+Sentence: Moreover, devotees chant Vedic hymns and offer prayers to God.
+Sentence Type: Prayog Vidhi | Confidence: 0.8253
+
+Sentence: Moreover, devotees chant Vedic hymns and offer prayers to God.
+Sentence Type: Prayog Vidhi | Confidence: 0.8253
+
+Sentence: Popular sweets include the Modak, which was believed to the favourite sweet of Lord Ganesha.
+Sentence Type: Purakalp | Confidence: 0.6196
+
+Sentence: Celebrations begin in the Bhadrapada month (also called Bhaado) of the Hindu Calendar.
+Sentence Type: Purakalp | Confidence: 0.7278
+
+Sentence: This month corresponds to August or September in the Gregorian calendar. It ends exactly 11 days after the start.
+Sentence Type: Anuvad | Confidence: 0.654
+
+Sentence: The public celebrates this festival by the installation of clay idols of Ganesha.
+Sentence Type: Viniyog Vidhi | Confidence: 0.826
+
+Sentence: Elaborate stages, called pandals, are also seen as a part of the celebration.
+Sentence Type: Prayog Vidhi | Confidence: 0.6808
+
+Sentence: Temples and pandals often distribute offerings (called prasadams) to the general public.
+Sentence Type: Prayog Vidhi | Confidence: 0.8271
+
+Sentence: When the festival ends, the idols of Lord Ganesha are carried in a public procession, often accompanied by music and dancing.
+Sentence Type: Purakalp | Confidence: 0.6056
+
+Sentence: It is then submerged in a nearby body of water or sea.
+Sentence Type: Anuvad | Confidence: 0.6451
+
+Sentence: From a cultural perspective, Lord Ganesha signifies new beginnings and destroys any hindrances and obstructions.
+Sentence Type: Prayog Vidhi | Confidence: 0.5762
+
+Sentence: However, the festival has been observed outside India as well, in communities where Indians live.
+Sentence Type: Purakalp | Confidence: 0.5651
+
+Sentence: Also known as Vinayaka Chaturthi, the festival marks the birth of the Hindu God Ganesha.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5158
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: More specifically, the festival signifies the arrival of Lord Ganesha with his mother, Goddess Parvati to earth from Mount Kailash (Kailash Parvat).
+Sentence Type: Purakalp | Confidence: 0.8436
+
+Sentence: It is believed that when the clay idol dissolves, Lord Ganesha returns to Mount Kailash.
+Sentence Type: Purakalp | Confidence: 0.7457
+
+Sentence: The celebrations are especially grand in the states of Andhra Pradesh, Chhattisgarh, Goa, Gujarat, Karnataka, Kerala, Madhya Pradesh, Maharashtra, Odisha, Telangana and West Bengal.
+Sentence Type: Purakalp | Confidence: 0.9739
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+
+Paragraph 15
+--------------------------------------------------------------------------------
+Sentence: Self-confidence is a state of mind where someone pushes their boundaries and encourages belief from the very beginning, and this comes from a place of self-love.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8419
+
+Sentence: Everyone who has self-confidence gets to enjoy various perks that come along with that state of mind.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7243
+
+Sentence: Overconfident people tend not to acknowledge every form of criticism and work on it.
+Sentence Type: Purakalp | Confidence: 0.5329
+
+Sentence: If Confidence is the key to success, or we can say it the first step towards success. If a person possesses self-confidence, then he/she has inevitably won half the battle.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7131
+
+Sentence: It’s because self-confident people understand the impact of believing in themselves and relying on their abilities.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6116
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: It helps you face your failure and own up to it in a positive light.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6822
+
+Sentence: It helps you rise multiple times to believe that you will excel and improve in your next attempt.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7622
+
+Sentence: So having moderation helps one attain just the right amount of self-confidence and self-love that will assure them success and satisfaction and happiness that we’d all love to experience from life.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6006
+
+Sentence: The way to gain self-confidence is completely personal and an internal decision, so no speech or essay or conversation will leave a person lacking; it changes all at once.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7261
+
+Sentence: Just like self-love, self-confidence takes time to acquire.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7321
+
+Sentence: But once you start believing in yourself, no one can stop you from conquering all the heights in your life and career.
+Sentence Type: Adhikar Vidhi | Confidence: 0.8711
+
+Sentence: You ought to love yourself to gain that freedom from doubting your actions.
+Sentence Type: Prayog Vidhi | Confidence: 0.6233
+
+Sentence: Though being confident in themselves is one of the best abilities to acquire,
+Sentence Type: Stuti | Confidence: 0.8518
+
+Sentence: We see people in school, workplaces and public sectors who have achieved success be more initiative, more forward and active, and more confident with their decisions, making them stand out from the crowd.
+Sentence Type: Adhikar Vidhi | Confidence: 0.8131
+
+Sentence: But when it comes to a person who cannot trust themselves or believe in themselves, success is a hard gain for them.
+Sentence Type: Anuvad | Confidence: 0.6506
+
+Sentence: but one must also be familiar with the fine line separating self-confidence with overconfidence.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6656
+
+Sentence: Excess of anything is bad, and self-confidence is no exception to that rule.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6249
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: They become more vulnerable to criticism and failure.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5488
+
+Sentence: They also find it super hard to get back on their feet and carry on.
+Sentence Type: Adhikar Vidhi | Confidence: 0.666
+
+Sentence: One of them being is finding the magnitude of a difficult job lesser than it is.
+Sentence Type: Stuti | Confidence: 0.8025
+
+Sentence: If you somehow lack this ability, there are high chances of you overcoming with pessimism.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5301
+
+Sentence: Their narcissism leads them to spiral down in the tunnel of failure.
+Sentence Type: Adhikar Vidhi | Confidence: 0.574
+
+
+Paragraph 18
+--------------------------------------------------------------------------------
+Sentence: A teacher is a potter that makes molds the individuals throughout their life.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7767
+
+Sentence: My Aim in life is to become a teacher and inspires young minds.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5507
+
+Sentence: The students who do not study well look for short cuts like copying in examination, but not to much use.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5795
+
+Sentence: A teacher holds the capability to change the desired needs of the world and improve it. They influence some aspects of a student’s life.
+Sentence Type: Anuvad | Confidence: 0.6309
+
+Sentence: They can make or mar a student’s life through their teaching.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5732
+
+Sentence: Sometimes, copying is organized on a mass scale.
+Sentence Type: Anuvad | Confidence: 0.5553
+
+Sentence: Some students use every method to cheat the invigilator and if they are caught, they shed crocodile tears.
+Sentence Type: Adhikar Vidhi | Confidence: 0.583
+
+Sentence: They beg before the supervisors but some aggressive students threaten the authorities with dire consequences.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6078
+
+Sentence: Their shrewd brain can be admired in the new methods they devise.
+Sentence Type: Prayog Vidhi | Confidence: 0.6616
+
+Sentence: As soon as the students receive the question paper, they note down the questions on a piece of paper and throw it out of the window.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5297
+
+Sentence: Their friends who are outside, write down the answers and try to smuggle them back to the students.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5854
+
+Sentence: They bribe the peon and the sweeper who bring these slips for them.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6812
+
+Sentence: They also go to the bathroom and collect the material from there.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6863
+
+Sentence: When they are caught, at first, they try to beg with an apology.
+Sentence Type: Prayog Vidhi | Confidence: 0.7894
+
+Sentence: If this method fails, then they try to threaten the invigilator.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7092
+
+Sentence: Some states have passed very strict laws to punish such students.
+Sentence Type: Purakalp | Confidence: 0.7651
+
+Sentence: I aim to become part of this honourable profession, and to one, to inspire the students.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7078
+
+Sentence: I aim to attain both personal and professional restitution as my Aim as a teacher.
+Sentence Type: Purakalp | Confidence: 0.7296
+
+Sentence: My goal as a teacher is to drive and influence every student to achieve a better place in life and leave them knowledgeable enough to survive through the challenging world.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5976
+
+Sentence: I aim to involve every growing student and influence them to uplift the needful and contribute to society’s upliftment.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6314
+
+Sentence: Students should well understand and keep in mind that copying serves no purpose, as said, “There is no short cut to success” and “Hard work is the only key to success.”
+Sentence Type: Adhikar Vidhi | Confidence: 0.5059
+
+Sentence: In short, having an aim helps the person grow and reach success. It is essential to set a goal and timely execute with a positive mind to achieve success.
+Sentence Type: Anuvad | Confidence: 0.6328
+
+Sentence: I sometimes wonder why do I aspire to become a teacher, and the choice emanated from a series of life experiences.
+Sentence Type: Anuvad | Confidence: 0.5776
+
+Sentence: This habit should stop otherwise it would bring about a total collapse of the education system.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6143
+
+Sentence: Education is a booming sector that gives a person the power to change the world.
+Sentence Type: Anuvad | Confidence: 0.5998
+
+Sentence: According to Willian Arthur Ward, the unexceptional teacher teaches his/her students, a good teacher explains thoroughly, a superior teacher performs demonstrations, while the most excellent teacher inspires young minds.
+Sentence Type: Prayog Vidhi | Confidence: 0.5835
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+
+Paragraph 28
+--------------------------------------------------------------------------------
+Sentence: Amir Khan has evolved as an actor.
+Sentence Type: Stuti | Confidence: 0.5972
+
+Sentence: In Bollywood and in art films, he has achieved great heights.
+Sentence Type: Prayog Vidhi | Confidence: 0.7607
+
+Sentence: As a very selective actor, Amir Khan only works in one film per year due to his commitment to the character.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7283
+
+Sentence: Supporting Jan lok pal bill and Narmada Bachao Andolan, he has raised his voice.
+Sentence Type: Prayog Vidhi | Confidence: 0.7294
+
+Sentence: As a result of his movie, he gained recognition as a success actor who worked with Juhi Chawla and was directed by Mansoor Khan while produced by Nasir Husain.
+Sentence Type: Prayog Vidhi | Confidence: 0.711
+
+Sentence: He achieved box office success with Dil Hai Ke Manta Nahin in 1991 and Dil Hai in 1990.
+Sentence Type: Prayog Vidhi | Confidence: 0.8813
+
+Sentence: In 1992, he conquered the heart of audiences with Jo Jeeta Wohi Sikandar and was there to rule forever.
+Sentence Type: Prayog Vidhi | Confidence: 0.7953
+
+Sentence: Among his best-known works are Andaz Apna Apna, Rangleela, Raja Hindustani, Lagaan, Sarfarosh, Dangal, Mangal Pandey and many others.
+Sentence Type: Purakalp | Confidence: 0.866
+
+Sentence: Satyamev Jayate is a talk show in which Amir Khan discusses various social causes.
+Sentence Type: Prayog Vidhi | Confidence: 0.852
+
+Sentence: Amir Khan also made his debut on television on 6th May, 2012.
+Sentence Type: Prayog Vidhi | Confidence: 0.749
+
+Sentence: On television and in real life, Amir Khan is associated with several social causes.
+Sentence Type: Utpatti Vidhi | Confidence: 0.6233
+
+Sentence: He is also the UNICEF regional goodwill ambassador and brand ambassador for Incredible India Tourism.
+Sentence Type: Prayog Vidhi | Confidence: 0.7559
+
+Sentence: By playing different characters in different genres, he has given variety to his audience.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6725
+
+Sentence: Currently, he is Indian cinema’s most admired and respected figure.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7588
+
+Sentence: In his production of Colonial drama Lagaan, Amir Khan has drawn International attention to Indian Cinema.
+Sentence Type: Purakalp | Confidence: 0.7171
+
+Sentence: It is through his movies that he continually attempts to raise awareness regarding social issues.
+Sentence Type: Stuti | Confidence: 0.5829
+
+Sentence: Honestly, he is an inspiration to me. He inspires me greatly because of his vision for life.
+Sentence Type: Stuti | Confidence: 0.646
+
+Sentence: There are several causes he supports, such as disaster relief, environmental health, health, education, human rights, slavery, human trafficking, etc.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5988
+
+Sentence: As an actor, Mr. Perfectionist takes his responsibility toward the society seriously in addition to his work on the screen.
+Sentence Type: Prayog Vidhi | Confidence: 0.7344
+
+Sentence: Bollywood superstar Amir Khan is the role model for every aspiring actor in the country.
+Sentence Type: Stuti | Confidence: 0.6756
+
+Sentence: He makes movies that are heartfelt and are cherished for a lifetime.
+Sentence Type: Stuti | Confidence: 0.6516
+
+Sentence: Critics and appreciators have praised his work. It’s not easy to become a star, but Amir has continuously evolved and reinvented his persona.
+Sentence Type: Stuti | Confidence: 0.6322
+
+Sentence: With a variety of skills to his disposal he has proved to be a successful actor, director, playback singer, and producer.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8403
+
+Sentence: Lagaan has also been in the top ten UK films list of the Locarno Film Festival and won public’s choice award there.
+Sentence Type: Purakalp | Confidence: 0.8362
+
+Sentence: This star has a great personality overall.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6914
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: In the 1970s, Amir Khan’s father Tasir Hussain and his uncle Nasir Hussain were both producers-directors and Tasir was born into a family of film makers.
+Sentence Type: Purakalp | Confidence: 0.6362
+
+Sentence: His debut in the Bollywood movie industry came with Yadon Ki Barat in 1973 as a child actor. Over the past 45 years since he made his first movie appearance,
+Sentence Type: Prayog Vidhi | Confidence: 0.7357
+
+Sentence: It has won a number of awards and has become a blockbuster hit.
+Sentence Type: Stuti | Confidence: 0.6547
+
+Sentence: He won the National Film Award for best film on family welfare for his debut feature Taare Zameen Par as well as numerous other awards for the film.
+Sentence Type: Stuti | Confidence: 0.693
+
+Sentence: Just like every other actor he has faced hits and flops, controversy and embarrassment as well.
+Sentence Type: Purakalp | Confidence: 0.5417
+
+
+Paragraph 29
+--------------------------------------------------------------------------------
+Sentence: In the summer break, I went on a 3-day trip to Shimla with my school.
+Sentence Type: Utpatti Vidhi | Confidence: 0.7249
+
+Sentence: The road was steep, and we encountered hundreds of langoors on the way.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7442
+
+Sentence: After travelling by train and bus to Kalka, we took a taxi to Shimla, and then checked in to our hotel.
+Sentence Type: Prayog Vidhi | Confidence: 0.8185
+
+Sentence: We visited the mall road on the first day.
+Sentence Type: Prayog Vidhi | Confidence: 0.8345
+
+Sentence: On our way back to the hotel we decided to stop at a restaurant on the mall road instead of eating momos as we walked down the street.
+Sentence Type: Prayog Vidhi | Confidence: 0.8638
+
+Sentence: We visited the Jakhu temple the next day.
+Sentence Type: Prayog Vidhi | Confidence: 0.8717
+
+Sentence: Later in the evening we visited a church and walked through the mall road again.
+Sentence Type: Prayog Vidhi | Confidence: 0.8627
+
+Sentence: While I had previously been to hillsides, this one had a very refreshing feeling to it.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6261
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: The weather was perfect and the place was stunning.
+Sentence Type: Stuti | Confidence: 0.7853
+
+Sentence: The company of friends made it even more memorable.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6153
+
+Sentence: It was such a treat to eat all of them that dinner was unaffordable.
+Sentence Type: Stuti | Confidence: 0.6821
+
+Sentence: We enjoyed the temple’s serene setting and enjoyed sitting in peace for some time. It was a little scary, but exciting at the same time.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5181
+
+Sentence: On the way back, we decided to trek down the road, which was an awesome experience.
+Sentence Type: Prayog Vidhi | Confidence: 0.8092
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: After I entered my 6th grade, my parents allowed me to go on school trips for the first time.
+Sentence Type: Purakalp | Confidence: 0.7343
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+
+Paragraph 30
+--------------------------------------------------------------------------------
+Sentence: A chair is an important piece of furniture for any school or office.
+Sentence Type: Utpatti Vidhi | Confidence: 0.7996
+
+Sentence: The design of a chair is very important.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6455
+
+Sentence: The chair should be comfortable and provide good support for the user.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8189
+
+Sentence: It is also important that the chair is stable and will not tip over easily.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5719
+
+Sentence: It should be strong, comfortable and perfect to withstand the requirements.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6848
+
+Sentence: In many schools, students are required to bring their own chairs to class.
+Sentence Type: Prayog Vidhi | Confidence: 0.586
+
+Sentence: It is also important to consider the environment in which the chair will be used.
+Sentence Type: Prayog Vidhi | Confidence: 0.6828
+
+Sentence: If the chair is to be used in a school, it should be able to withstand the wear and tear of daily use.
+Sentence Type: Prayog Vidhi | Confidence: 0.6797
+
+Sentence: It is important to choose a chair that is best suited for the individual’s needs. Some people prefer a soft, comfortable chair, while others prefer a more sturdy, hard-backed chair.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6129
+
+Sentence: If the chair is to be used in an office, it should be comfortable and stylish.
+Sentence Type: Parakruti | Confidence: 0.565
+
+Sentence: A chair provides a place for a person to sit, and is often used as a place to store books or other materials.
+Sentence Type: Anuvad | Confidence: 0.8313
+
+Sentence: Therefore, a chair is important piece of furniture, required everywhere at schools, college, offices, at home etc.
+Sentence Type: Utpatti Vidhi | Confidence: 0.6793
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: There are many different types of chairs available on the market, from traditional wooden chairs to modern plastic chairs.
+Sentence Type: Purakalp | Confidence: 0.8435
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+
+Paragraph 32
+--------------------------------------------------------------------------------
+Sentence: Kalpana Chawla was India’s first woman astronaut.
+Sentence Type: Utpatti Vidhi | Confidence: 0.7488
+
+Sentence: In fact, Kalpana was one among the 566 people who went to space (as of 2020).
+Sentence Type: Prayog Vidhi | Confidence: 0.6879
+
+Sentence: Ever since childhood, Kalpana had a fascination with aeroplanes and flight.
+Sentence Type: Prayog Vidhi | Confidence: 0.6771
+
+Sentence: Kalpana was also a very bright student, having graduated from the Tagore School.
+Sentence Type: Prayog Vidhi | Confidence: 0.6988
+
+Sentence: She joined in 1995 and was selected for her first flight in 1996.
+Sentence Type: Prayog Vidhi | Confidence: 0.7791
+
+Sentence: She performed many experiments during her stay.
+Sentence Type: Prayog Vidhi | Confidence: 0.7331
+
+Sentence: She even accompanied her father to local flying clubs, where her fascination with planes only grew.
+Sentence Type: Prayog Vidhi | Confidence: 0.9144
+
+Sentence: Her excellent grades helped her secure a seat in Aeronautical Engineering from Punjab Engineering College. She graduated and eventually moved to the United States, where she pursued a Master of Science degree from the University of Texas at Arlington.
+Sentence Type: Prayog Vidhi | Confidence: 0.9255
+
+Sentence: Furthermore, Kalpana went on to secure a second Master’s as well as a P.hD degree from the University of Colorado Boulder.
+Sentence Type: Prayog Vidhi | Confidence: 0.7676
+
+Sentence: After securing US citizenship, she applied for the NASA Astronaut Corps, a unit of NASA that selects, trains, and provides astronauts for various missions in space.
+Sentence Type: Prayog Vidhi | Confidence: 0.8217
+
+Sentence: Her first mission in space began on 19th November 1997, aboard the Space Shuttle Columbia.
+Sentence Type: Prayog Vidhi | Confidence: 0.6422
+
+Sentence: She safely returned to earth and was eventually selected for the second mission, which was scheduled to launch in July 2002.
+Sentence Type: Purakalp | Confidence: 0.6957
+
+Sentence: Kalpana’s remains, along with the six other members were cremated and scattered at Zion National Park, Utah.
+Sentence Type: Purakalp | Confidence: 0.7833
+
+Sentence: During the ill-fated flight, Kalpana had exchanged emails with the band as she was a big fan. She even carried two of their CD albums to space.
+Sentence Type: Purakalp | Confidence: 0.7506
+
+Sentence: Hence, the tragedy was more personal for the band. Kalpana Chawla died doing what she loved.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8104
+
+Sentence: This event was captured by people with cameras on the ground as well as other military and government installations.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6712
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: She achieved a feat that many people only dream about.
+Sentence Type: Stuti | Confidence: 0.7417
+
+Sentence: Her flight mission saw her clocking 15 days in space.
+Sentence Type: Prayog Vidhi | Confidence: 0.6572
+
+Sentence: The famous English rock band, Deep Purple had released an instrumental song called “Contact Lost” as a tribute.
+Sentence Type: Purakalp | Confidence: 0.7804
+
+Sentence: Her dedication and interest in flight and space travel have resonated with countless other individuals, inspiring them to follow their dreams.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6383
+
+Sentence: She is considered a national hero in India and has posthumously received many awards and medals for her work.
+Sentence Type: Purakalp | Confidence: 0.6285
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: When put into perspective, out of 7.8 billion people on earth, a total of just 566 individuals have travelled to space.
+Sentence Type: Anuvad | Confidence: 0.4962
+
+Sentence: Kalpana Chawla was born on 17 March 1962 in Karnal, Haryana.
+Sentence Type: Prayog Vidhi | Confidence: 0.7137
+
+Sentence: When put into perspective, out of 7.8 billion people on earth, a total of just 566 individuals have travelled to space.
+Sentence Type: Anuvad | Confidence: 0.4962
+
+Sentence: Kalpana Chawla was born on 17 March 1962 in Karnal, Haryana.
+Sentence Type: Prayog Vidhi | Confidence: 0.7137
+
+Sentence: On 1 February 2003, Space Shuttle Columbia broke apart when it re-entered the earth’s atmosphere.
+Sentence Type: Ninda | Confidence: 0.6653
+
+Sentence: During that time, the media and many organisations paid tribute to the fallen astronauts through many songs, novels and even naming dedications.
+Sentence Type: Purakalp | Confidence: 0.7066
+
+Sentence: Moreover, a mountain was named in honour of the fallen astronauts in Colorado, called the Columbia Point.
+Sentence Type: Purakalp | Confidence: 0.7765
+
+Sentence: However, the second mission posed many technical problems and other unforeseen events right before the launch.
+Sentence Type: Ninda | Confidence: 0.6642
+
+Sentence: Hence, the mission was finally postponed to January 2003.
+Sentence Type: Purakalp | Confidence: 0.7683
+
+Sentence: Unfortunately, this would be her last mission as the space shuttle she and six other astronauts were flying in disintegrated.
+Sentence Type: Purakalp | Confidence: 0.6031
+
+
+Paragraph 36
+--------------------------------------------------------------------------------
+Sentence: In a glimpse of his love for children, our land began to remember his birthday as Children’s Day.
+Sentence Type: Prayog Vidhi | Confidence: 0.4197
+
+Sentence: The folios of the life of Pt. Nehru are turned on this day and the offering arranged by him for the betterment of the kids is told.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5605
+
+Sentence: Children’s Day is celebrated in many ways.
+Sentence Type: Stuti | Confidence: 0.6502
+
+Sentence: The main purpose of this celebration was to make all the citizens of India aware of giving rights to children to get the education.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7171
+
+Sentence: Especially in schools, events are arranged to rejoice children’s day and several kinds of competitions are conducted.
+Sentence Type: Prayog Vidhi | Confidence: 0.6726
+
+Sentence: At this festival, children are made knowledgeable of their rights and responsibilities.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7401
+
+Sentence: Picnics and various sports activities are arranged to host small children.
+Sentence Type: Prayog Vidhi | Confidence: 0.9096
+
+Sentence: Many kinds of programs are also conducted on radios and television which guide the children.
+Sentence Type: Prayog Vidhi | Confidence: 0.74
+
+Sentence: Many non-government voluntary organizations are also working for the development of Children.
+Sentence Type: Prayog Vidhi | Confidence: 0.6842
+
+Sentence: If we need to preserve our future, then it is the duty of all of us to build the future of these children in a better direction.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6381
+
+Sentence: It is their right to grow in the right direction and hence a well-organized and wealthy nation can be developed, depending on the future of the children.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6298
+
+Sentence: hence we should recognize our children as the wealth of the country and protect them and develop their future.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7202
+
+Sentence: Children’s Day is dedicated to the care of children, but there is still a lot of consideration needed in India.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6874
+
+Sentence: It is just not the government’s responsibility but the moral duty of all of us to save the fate of the children.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7041
+
+Sentence: If we need to make our country great, then we must pay attention to these innocent souls. Only then our nation will become prominent.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7325
+
+Sentence: On this special day Pt. Jawaharlal Nehru is given tribute.
+Sentence Type: Anuvad | Confidence: 0.6927
+
+Sentence: Children’s day is commemorated with great joy in our nation.
+Sentence Type: Stuti | Confidence: 0.6792
+
+Sentence: Children’s Day has party organizations in our life.
+Sentence Type: Stuti | Confidence: 0.7342
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Nehru Ji had a glorious love for children and considered that children are the upcoming future creators of the nation.
+Sentence Type: Purakalp | Confidence: 0.7196
+
+Sentence: Since Jawaharlal Nehru used to say that the property of any nation is not in its repository but in their schools,
+Sentence Type: Adhikar Vidhi | Confidence: 0.5684
+
+Sentence: In India, it is rejoiced by arranging some cultural events and celebrations.
+Sentence Type: Purakalp | Confidence: 0.82
+
+Sentence: Children have been freed from child labour based on the Force labour Act law, but still, we have failed to give an identification to their development.
+Sentence Type: Ninda | Confidence: 0.7235
+
+Sentence: The youths of today are the eternity of India.
+Sentence Type: Purakalp | Confidence: 0.7375
+
+Sentence: But we do not even comprehend its primary purpose.
+Sentence Type: Adhikar Vidhi | Confidence: 0.4768
+
+
+Paragraph 55
+--------------------------------------------------------------------------------
+Sentence: A garden is one of the main attractions of a house, adding beauty and creating a soothing atmosphere around the home.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5471
+
+Sentence: Home-grown produce is free from pesticides, insecticides, and artificial colors, making it safe and healthy for children and the elderly.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6852
+
+Sentence: A garden also provides space for outdoor games, encouraging children to be active and physically fit throughout the day.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7861
+
+Sentence: A garden offers relief from the routine of life and brings mental relaxation.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7516
+
+Sentence: A garden creates a calm environment that relaxes both the mind and body.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8816
+
+Sentence: A garden provides an opportunity to practice rainwater harvesting by setting up storage tanks to collect rainwater.
+Sentence Type: Prayog Vidhi | Confidence: 0.6396
+
+Sentence: Maintaining a garden properly requires the knowledge and effort of a gardener.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6582
+
+Sentence: Regular trimming of grass and watering of plants are necessary to keep the greenery fresh and to prevent pests and diseases.
+Sentence Type: Prayog Vidhi | Confidence: 0.7032
+
+Sentence: Constructing a small shelter for pets in the garden is a good idea for those who own a dog or cat.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6866
+
+Sentence: Using sprinklers can help reduce unnecessary water wastage.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6569
+
+Sentence: Children can enjoy themselves by setting up small tents and playing there.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7347
+
+Sentence: People may also practice meditation in such a peaceful setting.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7326
+
+Sentence: It brings individuals closer to nature, where they can listen to birds chirping and watch squirrels moving about.
+Sentence Type: Adhikar Vidhi | Confidence: 0.9025
+
+Sentence: It keeps pets cheerful and energetic.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7428
+
+Sentence: The open space allows them to move around freely and enjoy the fresh air.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7658
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: It is not only pleasing to the eyes but also beneficial, as it gives us the chance to grow fresh fruits and vegetables.
+Sentence Type: Stuti | Confidence: 0.6309
+
+Sentence: Exercising in the midst of nature feels refreshing and helps restore balance and energy.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6065
+
+Sentence: Those who love a wide variety of flowers can plant different flowering plants in their garden, enhancing the beauty of the house.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6293
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: We should make efforts to save water in every possible way.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6027
+
+Sentence: Continuous stress and daily worries can frustrate a person after some time.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6606
+
+
+Paragraph 65
+--------------------------------------------------------------------------------
+Sentence: Education is a systematic process through which we gain knowledge, achieve progress, and bring prosperity and success into our lives.
+Sentence Type: Anuvad | Confidence: 0.653
+
+Sentence: Education and knowledge are closely connected, yet they are not exactly the same.
+Sentence Type: Viniyog Vidhi | Confidence: 0.4999
+
+Sentence: Education leads to enlightenment, spreads happiness, and forms the foundation of a civilized society.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8248
+
+Sentence: Through education, knowledge has been transmitted from one generation to the next.
+Sentence Type: Prayog Vidhi | Confidence: 0.6278
+
+Sentence: Education transforms us from within.
+Sentence Type: Prayog Vidhi | Confidence: 0.6944
+
+Sentence: It refines our character, strengthens our moral values, broadens our perspective, and prepares a nation for a brighter future.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7542
+
+Sentence: It is one of the essential elements that distinguishes human beings from other living creatures.
+Sentence Type: Anuvad | Confidence: 0.5503
+
+Sentence: Education is the organized system created by humans to pass on knowledge.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6357
+
+Sentence: In essence, education is the means through which knowledge is acquired and shared.
+Sentence Type: Anuvad | Confidence: 0.5815
+
+Sentence: It is a powerful force that shapes who we are today. Therefore, it is rightly said that the level of education determines the success of many nations around the world.
+Sentence Type: Stuti | Confidence: 0.6873
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Without education, the true purpose of human life cannot be fully realized.
+Sentence Type: Stuti | Confidence: 0.6763
+
+
+Paragraph 70
+--------------------------------------------------------------------------------
+Sentence: Importance of Discipline
+Sentence Type: Utpatti Vidhi | Confidence: 1.0
+
+Sentence: Discipline helps in developing good habits such as punctuality, honesty, and hard work.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7658
+
+Sentence: Discipline also helps in managing emotions and avoiding impulsive decisions.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6803
+
+Sentence: It teaches patience and perseverance.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6009
+
+Sentence: It motivates individuals to stay committed to their responsibilities.
+Sentence Type: Prayog Vidhi | Confidence: 0.7971
+
+Sentence: True discipline is about understanding the importance of rules and willingly following them.
+Sentence Type: Utpatti Vidhi | Confidence: 1.0
+
+Sentence: It builds character and strengthens moral values.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6396
+
+Sentence: Discipline starts at home and continues in school and society.
+Sentence Type: Viniyog Vidhi | Confidence: 0.522
+
+Sentence: In sports, discipline is essential for practice and performance.
+Sentence Type: Anuvad | Confidence: 0.5641
+
+Sentence: In the military, discipline ensures unity and effectiveness.
+Sentence Type: Prayog Vidhi | Confidence: 0.6465
+
+Sentence: Parents and teachers play an important role in teaching discipline to children.
+Sentence Type: Prayog Vidhi | Confidence: 0.5647
+
+Sentence: A disciplined person respects time, elders, and laws.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6668
+
+Sentence: A disciplined person can overcome difficulties more easily because they remain focused on their goals.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7021
+
+Sentence: In professional life, disciplined employees are more reliable and productive.
+Sentence Type: Adhikar Vidhi | Confidence: 0.8234
+
+Sentence: They manage time efficiently and meet deadlines.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7028
+
+Sentence: Self-discipline is especially important because it comes from within.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6481
+
+Sentence: It means following rules, maintaining self-control, and behaving responsibly.
+Sentence Type: Anuvad | Confidence: 0.8315
+
+Sentence: Athletes must follow strict routines to achieve success.
+Sentence Type: Prayog Vidhi | Confidence: 0.6478
+
+Sentence: Discipline is the key to success in life.
+Sentence Type: Anuvad | Confidence: 0.7115
+
+Sentence: Therefore, discipline is essential for personal growth and societal harmony.
+Sentence Type: Anuvad | Confidence: 0.7707
+
+Sentence: It creates a structured and successful life.
+Sentence Type: Stuti | Confidence: 0.6014
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: However, discipline should not be confused with punishment.
+Sentence Type: Parakruti | Confidence: 0.5298
+
+Sentence: Without discipline, life becomes disorganized and chaotic.
+Sentence Type: Anuvad | Confidence: 0.5934
+
+
+Paragraph 72
+--------------------------------------------------------------------------------
+Sentence: Importance of Physical Exercise
+Sentence Type: Utpatti Vidhi | Confidence: 1.0
+
+Sentence: Physical exercise is essential for maintaining good health.
+Sentence Type: Anuvad | Confidence: 0.647
+
+Sentence: Regular exercise strengthens muscles, improves blood circulation, and boosts immunity.
+Sentence Type: Prayog Vidhi | Confidence: 0.7419
+
+Sentence: It helps prevent diseases such as obesity, diabetes, and heart problems.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5988
+
+Sentence: Exercise also improves mental health by reducing stress and anxiety.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7573
+
+Sentence: Exercise improves concentration and memory power.
+Sentence Type: Viniyog Vidhi | Confidence: 0.832
+
+Sentence: It also promotes teamwork and sportsmanship.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7975
+
+Sentence: Physical fitness increases self-confidence and positivity.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7214
+
+Sentence: It also improves sleep quality.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8094
+
+Sentence: Activities like walking, jogging, swimming, yoga, and playing sports are beneficial.
+Sentence Type: Prayog Vidhi | Confidence: 0.6798
+
+Sentence: A balanced routine of study and exercise leads to overall development.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7176
+
+Sentence: Even simple habits like taking stairs instead of elevators can improve fitness.
+Sentence Type: Prayog Vidhi | Confidence: 0.7941
+
+Sentence: Students who engage in physical activities remain energetic and focused in their studies.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7778
+
+Sentence: Therefore, regular exercise should be a part of everyone’s daily routine.
+Sentence Type: Prayog Vidhi | Confidence: 0.6229
+
+Sentence: A healthy body supports a healthy mind.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6221
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: In today’s world, many people lead a sedentary lifestyle due to technology and busy schedules.
+Sentence Type: Purakalp | Confidence: 0.7012
+
+Sentence: Schools should encourage sports and physical education programs
+Sentence Type: Prayog Vidhi | Confidence: 0.6683
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+
+Paragraph 76
+--------------------------------------------------------------------------------
+Sentence: Science in Everyday Life
+Sentence Type: Utpatti Vidhi | Confidence: 0.7162
+
+Sentence: Science has made life more comfortable and convenient.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7234
+
+Sentence: Science also plays a crucial role in healthcare.
+Sentence Type: Viniyog Vidhi | Confidence: 0.3644
+
+Sentence: In agriculture, scientific methods improve crop production and ensure food security.
+Sentence Type: Parakruti | Confidence: 0.7129
+
+Sentence: Science encourages curiosity and critical thinking.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8864
+
+Sentence: From the moment we wake up in the morning, we use science in different ways.
+Sentence Type: Prayog Vidhi | Confidence: 0.6502
+
+Sentence: Even simple activities like boiling water, riding a bicycle, or switching on a fan involve scientific principles.
+Sentence Type: Prayog Vidhi | Confidence: 0.7651
+
+Sentence: Household appliances such as refrigerators, washing machines, and microwave ovens save time and effort.
+Sentence Type: Parakruti | Confidence: 0.6546
+
+Sentence: Vaccines, medicines, and medical equipment help in preventing and treating diseases.
+Sentence Type: Prayog Vidhi | Confidence: 0.6396
+
+Sentence: Mobile phones and the internet have revolutionized communication, allowing people to connect instantly across the world.
+Sentence Type: Purakalp | Confidence: 0.562
+
+Sentence: Farmers use improved seeds, fertilizers, and irrigation techniques developed through scientific research.
+Sentence Type: Prayog Vidhi | Confidence: 0.5731
+
+Sentence: It teaches us to ask questions and search for logical answers.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6899
+
+Sentence: Students should understand that science is not just a subject to study for exams but a way of understanding the world around us.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5572
+
+Sentence: Therefore, it is important to balance scientific progress with ethical values.
+Sentence Type: Anuvad | Confidence: 0.7757
+
+Sentence: In conclusion, science is deeply connected to our daily life and continues to improve the quality of human living.
+Sentence Type: Anuvad | Confidence: 0.6734
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: However, while science has many benefits, it should be used responsibly.
+Sentence Type: Parakruti | Confidence: 0.6522
+
+Sentence: Science is not limited to laboratories or classrooms; it is present in almost every aspect of our daily life.
+Sentence Type: Anuvad | Confidence: 0.5326
+
+Sentence: The alarm clock that wakes us up, the toothpaste we use to brush our teeth, the gas stove used for cooking, and the electricity that powers our homes are all results of scientific inventions.
+Sentence Type: Prayog Vidhi | Confidence: 0.7806
+
+Sentence: In transportation, cars, buses, trains, and airplanes are all products of scientific advancement.
+Sentence Type: Prayog Vidhi | Confidence: 0.7051
+
+Sentence: During difficult times, such as pandemics, scientific research helps develop solutions quickly.
+Sentence Type: Prayog Vidhi | Confidence: 0.5999
+
+Sentence: Misuse of technology can lead to environmental problems and health issues.
+Sentence Type: Parakruti | Confidence: 0.7886
+
+
+Paragraph 78
+--------------------------------------------------------------------------------
+Sentence: The Importance of Self-Confidence
+Sentence Type: Utpatti Vidhi | Confidence: 0.9149
+
+Sentence: A self-confident person trusts themselves and does not easily give up in difficult situations.
+Sentence Type: Parakruti | Confidence: 0.7954
+
+Sentence: It means having a positive attitude toward oneself while remaining humble and respectful.
+Sentence Type: Anuvad | Confidence: 0.6863
+
+Sentence: Confidence grows when we prepare well and practice regularly.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5961
+
+Sentence: Self-confidence also helps in decision-making.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6862
+
+Sentence: It strengthens mental health by reducing anxiety and self-doubt.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5836
+
+Sentence: Similarly, practicing for speeches or competitions reduces fear and nervousness.
+Sentence Type: Anuvad | Confidence: 0.6377
+
+Sentence: When individuals trust themselves, they are less influenced by negative peer pressure.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6556
+
+Sentence: Parents and teachers play an important role in building confidence by encouraging children and appreciating their efforts.
+Sentence Type: Prayog Vidhi | Confidence: 0.5811
+
+Sentence: Setting small goals and achieving them step by step also increases confidence.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6345
+
+Sentence: Positive thinking, regular practice, and self-discipline are key factors in developing self-confidence.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7388
+
+Sentence: For students, self-confidence plays a major role in academic and personal success.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5211
+
+Sentence: When students believe in themselves, they participate actively in class, ask questions without fear, and express their ideas clearly.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6802
+
+Sentence: It is the belief in one’s own abilities, skills, and judgment.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8003
+
+Sentence: Therefore, self-confidence is the foundation of success and personal growth.
+Sentence Type: Anuvad | Confidence: 0.5595
+
+Sentence: Self-confidence is one of the most important qualities a person can develop.
+Sentence Type: Stuti | Confidence: 0.9186
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: For example, a student who studies sincerely for exams will feel more confident while writing the paper.
+Sentence Type: Purakalp | Confidence: 0.8844
+
+Sentence: Every successful person in history faced difficulties but remained confident in their abilities.
+Sentence Type: Prayog Vidhi | Confidence: 0.7187
+
+Sentence: In life, challenges are unavoidable, but confidence gives us the courage to face them bravely.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7144
+
+Sentence: Lack of confidence, on the other hand, may prevent a student from performing well even if they are talented.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7402
+
+Sentence: Self-confidence does not mean arrogance or thinking that one is better than others.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7156
+
+Sentence: Failures should not destroy confidence; instead, they should be treated as opportunities to learn and improve.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7
+
+
+Paragraph 82
+--------------------------------------------------------------------------------
+Sentence: The Role of Youth in Nation Building
+Sentence Type: Utpatti Vidhi | Confidence: 0.7602
+
+Sentence: They represent energy, creativity, and innovation.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5749
+
+Sentence: Young people have fresh ideas and enthusiasm to bring change in society.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6847
+
+Sentence: Youth participation in social activities, community service, and awareness campaigns helps in solving societal problems.
+Sentence Type: Prayog Vidhi | Confidence: 0.7301
+
+Sentence: Youth also play an important role in maintaining unity and harmony in a diverse country.
+Sentence Type: Purakalp | Confidence: 0.6099
+
+Sentence: If guided properly, they can contribute significantly to the development of the nation.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6821
+
+Sentence: They can promote environmental protection, literacy programs, and health awareness in their communities.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5257
+
+Sentence: By respecting different cultures and religions, they strengthen national integration.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7018
+
+Sentence: In the political sphere, youth can raise their voices against injustice and corruption.
+Sentence Type: Prayog Vidhi | Confidence: 0.6079
+
+Sentence: Proper guidance from parents, teachers, and leaders is essential.
+Sentence Type: Anuvad | Confidence: 0.615
+
+Sentence: Sports, arts, and entrepreneurship also offer productive channels for youth energy.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7515
+
+Sentence: When young individuals are educated and skilled, they can contribute to economic growth and technological advancement.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6549
+
+Sentence: Their active participation in democratic processes strengthens governance.
+Sentence Type: Prayog Vidhi | Confidence: 0.7989
+
+Sentence: When youth are motivated and responsible, they become agents of progress and reform.
+Sentence Type: Anuvad | Confidence: 0.7821
+
+Sentence: Education plays a crucial role in shaping responsible youth.
+Sentence Type: Anuvad | Confidence: 0.5841
+
+Sentence: Therefore, youth are not just the future of the nation; they are its present strength.
+Sentence Type: Anuvad | Confidence: 0.4055
+
+Sentence: Their dedication, innovation, and hard work can lead a country toward prosperity and peace.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6183
+
+Sentence: However, youth energy must be directed positively.
+Sentence Type: Parakruti | Confidence: 0.7293
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Youth are the backbone of any nation.
+Sentence Type: Purakalp | Confidence: 0.6299
+
+Sentence: The future of a country depends largely on its young generation.
+Sentence Type: Purakalp | Confidence: 0.6159
+
+Sentence: Skill development programs and employment opportunities should be provided to empower young people.
+Sentence Type: Purakalp | Confidence: 0.7413
+
+Sentence: History shows that many revolutions and reforms were led by young individuals who dreamed of a better society.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5555
+
+Sentence: Parakalp – If they fall into bad habits such as substance abuse or violence, it can harm both themselves and society.
+Sentence Type: Parakruti | Confidence: 0.6613
+
+
+Paragraph 87
+--------------------------------------------------------------------------------
+Sentence: Quantum Technology: The Next Technological Revolution
+Sentence Type: Viniyog Vidhi | Confidence: 0.5235
+
+Sentence: This allows them to solve extremely complex problems much faster than ordinary computers.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6699
+
+Sentence: Unlike traditional computers that use bits (0s and 1s), quantum computers use quantum bits or qubits, which can exist in multiple states at the same time.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6792
+
+Sentence: Companies like IBM and Google are investing heavily in quantum research.
+Sentence Type: Purakalp | Confidence: 0.7852
+
+Sentence: Governments are also funding projects because quantum computing could revolutionize fields such as medicine, climate modelling, and cybersecurity.
+Sentence Type: Purakalp | Confidence: 0.7414
+
+Sentence: Students today may witness a technological shift that changes industries and global power structures.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7519
+
+Sentence: The challenge lies in preparing society for both the benefits and the risks of this emerging technology.
+Sentence Type: Anuvad | Confidence: 0.6827
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Although quantum computing is still in its early stages, its potential impact is enormous.
+Sentence Type: Viniyog Vidhi | Confidence: 0.4847
+
+Sentence: However, quantum technology also presents risks.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7041
+
+Sentence: Today, scientists are working on what may become the next breakthrough—quantum technology.
+Sentence Type: Purakalp | Confidence: 0.5418
+
+Sentence: In the past, the industrial revolution changed manufacturing, and the digital revolution transformed communication.
+Sentence Type: Stuti | Confidence: 0.638
+
+Sentence: For example, quantum systems may help discover new medicines or predict weather patterns more accurately.
+Sentence Type: Purakalp | Confidence: 0.7246
+
+Sentence: It could break current encryption systems, making sensitive information vulnerable.
+Sentence Type: Parakruti | Confidence: 0.7124
+
+Sentence: This creates a race between developing quantum computers and designing quantum-safe security systems.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6666
+
+
+Paragraph 95
+--------------------------------------------------------------------------------
+Sentence: Genetic Engineering: Promise and Ethical Questions
+Sentence Type: Anuvad | Confidence: 0.6785
+
+Sentence: Should humans have the power to alter life at such a fundamental level?
+Sentence Type: Stuti | Confidence: 0.6316
+
+Sentence: Genetic engineering allows scientists to change the DNA of plants, animals, and even humans to improve certain traits.
+Sentence Type: Prayog Vidhi | Confidence: 0.6104
+
+Sentence: While genetic engineering can cure diseases,
+Sentence Type: Prayog Vidhi | Confidence: 0.7688
+
+Sentence: Organizations such as the World Health Organization monitor global discussions on gene editing to ensure safety and ethical standards.
+Sentence Type: Purakalp | Confidence: 0.8768
+
+Sentence: Scientists must follow strict guidelines before conducting experiments.
+Sentence Type: Prayog Vidhi | Confidence: 0.6466
+
+Sentence: This technology offers hope to millions suffering from genetic disorders.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6452
+
+Sentence: Genetic engineering has the potential to transform medicine and agriculture, yet it must be handled with responsibility and caution.
+Sentence Type: Anuvad | Confidence: 0.5113
+
+Sentence: Modern science has reached a stage where humans can modify genes—the basic units of heredity in living organisms.
+Sentence Type: Anuvad | Confidence: 0.6238
+
+Sentence: The issue is not only scientific but moral and social.
+Sentence Type: Parakruti | Confidence: 0.5968
+
+Sentence: However, along with hope comes serious ethical questions.
+Sentence Type: Parakruti | Confidence: 0.6016
+
+Sentence: In the end, progress should serve humanity, not create new divisions or risks.
+Sentence Type: Anuvad | Confidence: 0.7836
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: There are also concerns about inequality, as expensive treatments may only be available to wealthy people.
+Sentence Type: Parakruti | Confidence: 0.7775
+
+Sentence: For instance, crops can be made resistant to pests, and certain diseases may be treated by correcting faulty genes.
+Sentence Type: Prayog Vidhi | Confidence: 0.7195
+
+Sentence: The famous CRISPR technology has made gene editing faster and more precise, but it has also increased debate worldwide.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6096
+
+Sentence: Different cultures and religions have different views on altering human genes.
+Sentence Type: Viniyog Vidhi | Confidence: 0.688
+
+Sentence: it could also be misused to create “designer babies” with selected physical features or abilities.
+Sentence Type: Parakruti | Confidence: 0.7309
+
+
+Paragraph 109
+--------------------------------------------------------------------------------
+Sentence: How Satellites Help the World
+Sentence Type: Prayog Vidhi | Confidence: 0.5278
+
+Sentence: They also make GPS navigation possible, which helps people find directions while traveling.
+Sentence Type: Adhikar Vidhi | Confidence: 0.872
+
+Sentence: Weather forecasting is another important service provided by satellites.
+Sentence Type: Viniyog Vidhi | Confidence: 0.804
+
+Sentence: Satellites are also useful during natural disasters.
+Sentence Type: Prayog Vidhi | Confidence: 0.5877
+
+Sentence: Scientists study images from satellites to predict storms, rainfall, and other weather changes.
+Sentence Type: Prayog Vidhi | Confidence: 0.7893
+
+Sentence: They help rescue teams locate affected areas and plan relief work.
+Sentence Type: Prayog Vidhi | Confidence: 0.8328
+
+Sentence: Space agencies like ISRO and NASA regularly launch satellites for communication, research, and environmental observation.
+Sentence Type: Prayog Vidhi | Confidence: 0.551
+
+Sentence: When you use maps on your phone to locate a place, satellites are helping you.
+Sentence Type: Prayog Vidhi | Confidence: 0.6109
+
+Sentence: These satellites also help scientists study climate change and monitor forests and oceans.
+Sentence Type: Prayog Vidhi | Confidence: 0.7803
+
+Sentence: A satellite is a machine launched into space to collect information and send signals back to Earth.
+Sentence Type: Prayog Vidhi | Confidence: 0.8829
+
+Sentence: Without satellites, modern communication and weather prediction would be very difficult.
+Sentence Type: Stuti | Confidence: 0.7597
+
+Sentence: They quietly orbit the Earth, helping people in many ways every day.
+Sentence Type: Purakalp | Confidence: 0.534
+
+Sentence: Although we cannot see them easily, satellites play an important role in our everyday lives.
+Sentence Type: Stuti | Confidence: 0.5605
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: High above the Earth, thousands of satellites move around our planet in space.
+Sentence Type: Purakalp | Confidence: 0.5732
+
+Sentence: For example, satellites help us watch television programs and use mobile phones.
+Sentence Type: Purakalp | Confidence: 0.7139
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+
+Paragraph 113
+--------------------------------------------------------------------------------
+Sentence: Artificial Intelligence in Everyday Life
+Sentence Type: Utpatti Vidhi | Confidence: 0.5814
+
+Sentence: These tasks include recognizing speech, solving problems, learning from data, and making decisions.
+Sentence Type: Anuvad | Confidence: 0.634
+
+Sentence: AI also plays a role in transportation, healthcare, and education.
+Sentence Type: Viniyog Vidhi | Confidence: 0.5232
+
+Sentence: These systems can understand spoken commands and respond to questions.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6548
+
+Sentence: AI is also used in recommendation systems on websites and streaming platforms.
+Sentence Type: Purakalp | Confidence: 0.6075
+
+Sentence: Navigation apps use AI algorithms to analyse traffic conditions and suggest the fastest routes.
+Sentence Type: Prayog Vidhi | Confidence: 0.8015
+
+Sentence: In hospitals, AI systems assist doctors in analysing medical images and identifying diseases.
+Sentence Type: Prayog Vidhi | Confidence: 0.7754
+
+Sentence: In education, AI-powered tools help personalize learning experiences for students by adapting lessons according to their progress.
+Sentence Type: Prayog Vidhi | Confidence: 0.5859
+
+Sentence: For this reason, researchers and policymakers are working to ensure that AI is developed in a safe and ethical manner.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6075
+
+Sentence: When used responsibly, it can help solve complex problems, increase efficiency, and support scientific research.
+Sentence Type: Adhikar Vidhi | Confidence: 0.8337
+
+Sentence: Understanding AI is becoming increasingly important for students who will grow up in a technology-driven world.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6284
+
+Sentence: Artificial Intelligence, often called AI, refers to computer systems that can perform tasks that normally require human intelligence.
+Sentence Type: Anuvad | Confidence: 0.7108
+
+Sentence: Artificial Intelligence has the potential to improve many aspects of human life.
+Sentence Type: Stuti | Confidence: 0.6735
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: AI technology is becoming increasingly common in everyday life, even though many people may not realize it.
+Sentence Type: Stuti | Confidence: 0.6435
+
+Sentence: One example of AI is voice assistants used on smartphones and smart speakers.
+Sentence Type: Purakalp | Confidence: 0.7712
+
+Sentence: For instance, when watching videos on YouTube, the platform suggests new videos based on previous viewing choices.
+Sentence Type: Purakalp | Confidence: 0.6251
+
+Sentence: However, the rapid growth of AI also raises important questions.
+Sentence Type: Purakalp | Confidence: 0.4707
+
+Sentence: Some people worry about job changes as machines become capable of performing certain tasks.
+Sentence Type: Parakruti | Confidence: 0.7096
+
+Sentence: Others are concerned about privacy and the responsible use of data.
+Sentence Type: Parakruti | Confidence: 0.6411
+
+
+Paragraph 115
+--------------------------------------------------------------------------------
+Sentence: The Global Effort to Explore Mars
+Sentence Type: Stuti | Confidence: 0.6725
+
+Sentence: It is one of the closest planets to Earth and shares some similarities with our planet.
+Sentence Type: Stuti | Confidence: 0.7579
+
+Sentence: Many countries are involved in studying Mars through space missions.
+Sentence Type: Prayog Vidhi | Confidence: 0.6197
+
+Sentence: These missions examine the planet’s soil, atmosphere, and climate.
+Sentence Type: Prayog Vidhi | Confidence: 0.6207
+
+Sentence: Scientists are particularly interested in whether water once existed on Mars.
+Sentence Type: Prayog Vidhi | Confidence: 0.7763
+
+Sentence: Another goal of Mars exploration is to understand whether humans could one day live on the planet.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6236
+
+Sentence: Robotic spacecraft and rovers have been sent to the planet to explore its surface and collect data.
+Sentence Type: Prayog Vidhi | Confidence: 0.6756
+
+Sentence: Researchers are studying how astronauts might survive in the harsh conditions of Mars, where temperatures are extremely low and the atmosphere is thin.
+Sentence Type: Parakruti | Confidence: 0.7064
+
+Sentence: Technologies such as special habitats, protective suits, and advanced life-support systems are being developed for future missions.
+Sentence Type: Prayog Vidhi | Confidence: 0.8125
+
+Sentence: Because of this, scientists believe Mars may hold important clues about the history of the solar system and the possibility of life beyond Earth.
+Sentence Type: Adhikar Vidhi | Confidence: 0.666
+
+Sentence: The study of Mars not only expands scientific understanding but also inspires curiosity and imagination among people around the world.
+Sentence Type: Adhikar Vidhi | Confidence: 0.659
+
+Sentence: Mars, often called the “Red Planet,” has fascinated scientists and astronomers for many years.
+Sentence Type: Prayog Vidhi | Confidence: 0.6579
+
+Sentence: Discovering such evidence would be one of the most important scientific achievements in human history.
+Sentence Type: Stuti | Confidence: 0.8265
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: One famous rover mission operated by NASA has been exploring Mars and sending valuable information back to Earth.
+Sentence Type: Prayog Vidhi | Confidence: 0.7571
+
+Sentence: India has also successfully launched the Mars Orbiter Mission through ISRO.
+Sentence Type: Purakalp | Confidence: 0.7788
+
+Sentence: If water was present, it raises the possibility that simple forms of life might have existed there as well.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7009
+
+Sentence: Each new mission provides more knowledge about the planet and brings humanity closer to exploring deeper parts of the solar system.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7292
+
+Sentence: Although human missions to Mars are still many years away, scientific research continues to advance rapidly.
+Sentence Type: Prayog Vidhi | Confidence: 0.6526
+
+
+Paragraph 119
+--------------------------------------------------------------------------------
+Sentence: The Importance of International Space Cooperation
+Sentence Type: Utpatti Vidhi | Confidence: 1.0
+
+Sentence: International cooperation allows scientists and engineers from different nations to work together toward common goals.
+Sentence Type: Viniyog Vidhi | Confidence: 0.744
+
+Sentence: Space cooperation also encourages peaceful relationships among nations.
+Sentence Type: Viniyog Vidhi | Confidence: 0.8335
+
+Sentence: International cooperation is also important for monitoring Earth from space.
+Sentence Type: Viniyog Vidhi | Confidence: 0.7102
+
+Sentence: For this reason, many countries collaborate and share resources in order to conduct space missions.
+Sentence Type: Prayog Vidhi | Confidence: 0.7297
+
+Sentence: Astronauts from different countries live and work together aboard the station for several months at a time.
+Sentence Type: Prayog Vidhi | Confidence: 0.7544
+
+Sentence: Satellites operated by different countries collect valuable information about weather patterns, climate change, and natural disasters.
+Sentence Type: Prayog Vidhi | Confidence: 0.6928
+
+Sentence: Their research helps scientists understand how living organisms behave in microgravity conditions.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6679
+
+Sentence: This data helps scientists better understand the planet and respond to global challenges.
+Sentence Type: Adhikar Vidhi | Confidence: 0.811
+
+Sentence: Space exploration inspires people around the world to learn more about science and technology.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7417
+
+Sentence: When nations work together beyond Earth’s atmosphere, they demonstrate that cooperation can achieve remarkable results.
+Sentence Type: Adhikar Vidhi | Confidence: 0.793
+
+Sentence: Space exploration is one of humanity’s most exciting scientific achievements.
+Sentence Type: Utpatti Vidhi | Confidence: 0.7105
+
+Sentence: This space station orbits the Earth and serves as a laboratory where astronauts conduct scientific experiments.
+Sentence Type: Anuvad | Confidence: 0.6689
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: One famous example of such cooperation is the International Space Station.
+Sentence Type: Utpatti Vidhi | Confidence: 0.73
+
+Sentence: By sharing knowledge and technology, countries can achieve scientific progress more efficiently.
+Sentence Type: Purakalp | Confidence: 0.74
+
+Sentence: Space agencies such as NASA, European Space Agency, and ISRO often collaborate on missions and research projects.
+Sentence Type: Purakalp | Confidence: 0.7966
+
+Sentence: The future of space exploration will likely depend on continued collaboration between countries, scientists, and engineers worldwide.
+Sentence Type: Purakalp | Confidence: 0.6785
+
+Sentence: However, exploring space is extremely complex and expensive.
+Sentence Type: Parakruti | Confidence: 0.8077
+
+
+Paragraph 124
+--------------------------------------------------------------------------------
+Sentence: Protecting Endangered Animals
+Sentence Type: Prayog Vidhi | Confidence: 0.69
+
+Sentence: Protecting these animals is important to maintain the balance of ecosystems.
+Sentence Type: Prayog Vidhi | Confidence: 0.5593
+
+Sentence: When forests are cut down or polluted, animals lose their natural homes.
+Sentence Type: Prayog Vidhi | Confidence: 0.5497
+
+Sentence: People can also contribute to protecting wildlife.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6737
+
+Sentence: When these habitats are destroyed, animals struggle to survive.
+Sentence Type: Anuvad | Confidence: 0.6679
+
+Sentence: Climate change also affects wildlife by altering temperature and weather patterns, making it difficult for animals to adapt.
+Sentence Type: Parakruti | Confidence: 0.6364
+
+Sentence: Conservation efforts are being carried out worldwide to protect endangered species.
+Sentence Type: Prayog Vidhi | Confidence: 0.7954
+
+Sentence: Avoiding products made from animal parts, supporting conservation programs, and spreading awareness are simple but effective actions.
+Sentence Type: Prayog Vidhi | Confidence: 0.959
+
+Sentence: Wildlife sanctuaries and national parks provide safe environments where animals can live and reproduce.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5905
+
+Sentence: Education plays a key role in teaching future generations about the importance of biodiversity.
+Sentence Type: Utpatti Vidhi | Confidence: 0.9192
+
+Sentence: By taking responsibility today, humans can help preserve wildlife for the future.
+Sentence Type: Adhikar Vidhi | Confidence: 0.5729
+
+Sentence: Many animals around the world are in danger of becoming extinct. These animals are known as endangered species.
+Sentence Type: Purakalp | Confidence: 0.6797
+
+Sentence: Protecting endangered animals ensures that nature remains balanced and diverse.
+Sentence Type: Prayog Vidhi | Confidence: 0.6663
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: Null
+Sentence Type: Ninda | Confidence: 1.0
+
+Sentence: For example, tigers, elephants, and pandas depend on forests for food and shelter.
+Sentence Type: Purakalp | Confidence: 0.8545
+
+Sentence: Organizations like World Wildlife Fund work to protect animals and raise awareness about conservation.
+Sentence Type: Purakalp | Confidence: 0.8811
+
+Sentence: Every species has a role in the ecosystem.
+Sentence Type: Purakalp | Confidence: 0.5879
+
+Sentence: Their numbers are decreasing due to various reasons such as habitat destruction, pollution, climate change, and illegal hunting.
+Sentence Type: Parakruti | Confidence: 0.6297
+
+Sentence: Losing even one species can affect many others.
+Sentence Type: Adhikar Vidhi | Confidence: 0.7136
+
+
+Paragraph 125
+--------------------------------------------------------------------------------
+Sentence: The Growth of Digital Payments
+Sentence Type: Purakalp | Confidence: 0.5229
+
+Sentence: Digital payments allow people to send and receive money using mobile phones, computers, or cards instead of cash.
+Sentence Type: Prayog Vidhi | Confidence: 0.6387
+
+Sentence: One advantage of digital payments is safety.
+Sentence Type: Utpatti Vidhi | Confidence: 0.5244
+
+Sentence: With digital payment apps, people can pay bills, shop online, and transfer money within seconds.
+Sentence Type: Adhikar Vidhi | Confidence: 0.6719
+
+Sentence: Even small businesses and street vendors are now accepting digital payments.
+Sentence Type: Prayog Vidhi | Confidence: 0.7515
+
+Sentence: Banks and technology companies are working together to make these systems secure and reliable.
+Sentence Type: Prayog Vidhi | Confidence: 0.7144
+
+Sentence: Transactions are recorded electronically, which helps in keeping track of spending.
+Sentence Type: Prayog Vidhi | Confidence: 0.5687
+
+Sentence: Therefore, it is important to use trusted apps and keep personal information safe.
+Sentence Type: Anuvad | Confidence: 0.8071
+
+Sentence: As technology improves, more people will be able to use these systems, making financial transactions easier and more efficient worldwide.
+Sentence Type: Prayog Vidhi | Confidence: 0.5556
+
+Sentence: Carrying less cash reduces the risk of theft.
+Sentence Type: Viniyog Vidhi | Confidence: 0.6299
+
+Sentence: In recent years, the way people handle money has changed greatly.
+Sentence Type: Purakalp | Confidence: 0.6885
+
+Sentence: This system is becoming popular all over the world because it is fast, easy, and convenient.
+Sentence Type: Stuti | Confidence: 0.7161
+
+Sentence: Despite these challenges, digital payments are becoming an important part of modern life.
+Sentence Type: Stuti | Confidence: 0.7347
+
+Sentence: However, digital payments also have challenges.
+Sentence Type: Parakruti | Confidence: 0.6326
+
+Sentence: Governments also encourage digital payments to reduce corruption and improve transparency in financial systems.
+Sentence Type: Prayog Vidhi | Confidence: 0.8717
+
+Sentence: Not everyone has access to smartphones or the internet.
+Sentence Type: Parakruti | Confidence: 0.7355
+
+Sentence: There are also concerns about online fraud and data security.
+Sentence Type: Parakruti | Confidence: 0.7127
+

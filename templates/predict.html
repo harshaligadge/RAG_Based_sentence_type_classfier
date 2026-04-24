@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predict Sentence</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Predict Sentence Type</h1>
+        <p>Enter one sentence and classify its Vidhi type</p>
+    </div>
+
+    <div class="navbar">
+        <div>
+            <a href="{{ url_for('index') }}">Home</a>
+            <a href="{{ url_for('predict') }}">Predict Sentence</a>
+        </div>
+    </div>
+
+    <div class="form-box">
+        <h2>Enter Sentence</h2>
+
+        <form action="{{ url_for('predict') }}" method="POST">
+            <textarea name="sentence" placeholder="Enter your sentence here..." required>{{ sentence }}</textarea>
+            <button type="submit" class="btn btn-success">Predict</button>
+        </form>
+    </div>
+
+    {% if prediction %}
+    <div class="result-box">
+        <h3>Prediction Result</h3>
+
+        <p class="result-item">
+            <b>Sentence:</b> {{ sentence }}
+        </p>
+
+        <p class="result-item">
+            <b>Predicted Label:</b>
+            <span class="badge badge-blue">{{ prediction.predicted_label }}</span>
+        </p>
+
+        <p class="result-item">
+            <b>Confidence:</b>
+            <span class="badge badge-green">{{ prediction.confidence }}</span>
+        </p>
+
+        <p class="result-item">
+            <b>Supervised Label:</b>
+            <span class="badge badge-orange">{{ prediction.supervised_label }}</span>
+        </p>
+    </div>
+
+    <div class="result-box">
+        <h3>Retrieved Context</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Label</th>
+                    <th>Type</th>
+                    <th>Text</th>
+                    <th>Score</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for item in prediction.retrieved_context %}
+                <tr>
+                    <td>{{ item.label }}</td>
+                    <td>{{ item.kind }}</td>
+                    <td>{{ item.text }}</td>
+                    <td>{{ item.score }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% endif %}
+
+    <div class="footer">
+        <p>RAG Sentence Classifier Project</p>
+    </div>
+
+</div>
+
+</body>
+</html>

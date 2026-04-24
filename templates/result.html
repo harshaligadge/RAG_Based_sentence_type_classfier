@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RAG Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>Classification Results</h1>
+        <p>Model execution completed successfully</p>
+    </div>
+
+    <div class="navbar">
+        <div>
+            <a href="{{ url_for('index') }}">Home</a>
+            <a href="{{ url_for('predict') }}">Predict Sentence</a>
+        </div>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Total Sentences</h3>
+            <p>{{ total_sentences }}</p>
+        </div>
+
+        <div class="card">
+            <h3>Train Sentences</h3>
+            <p>{{ train_count }}</p>
+        </div>
+
+        <div class="card">
+            <h3>Test Sentences</h3>
+            <p>{{ test_count }}</p>
+        </div>
+
+        <div class="card">
+            <h3>Accuracy</h3>
+            <p>{{ accuracy }}</p>
+        </div>
+    </div>
+
+    <div class="result-box">
+        <h3>Evaluation Summary</h3>
+        <pre>{{ summary }}</pre>
+    </div>
+
+    <div class="result-box">
+        <h3>Download Output Files</h3>
+
+        <a class="btn" href="{{ url_for('download_file', filename='train_sentences.csv') }}">Train CSV</a>
+        <a class="btn" href="{{ url_for('download_file', filename='test_sentences.csv') }}">Test CSV</a>
+        <a class="btn" href="{{ url_for('download_file', filename='test_predictions.csv') }}">Predictions CSV</a>
+        <a class="btn" href="{{ url_for('download_file', filename='evaluation_summary.txt') }}">Evaluation Summary</a>
+        <a class="btn" href="{{ url_for('download_file', filename='predicted_output_format.txt') }}">Formatted Output</a>
+    </div>
+
+    <div class="footer">
+        <p>RAG Sentence Classifier Project</p>
+    </div>
+
+</div>
+
+</body>
+</html>
